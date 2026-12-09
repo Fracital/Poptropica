@@ -1,0 +1,36 @@
+<item id="3850"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  	<buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+	
+  	<textfields>
+		<text id="storeTitle">
+			<value>Pumpkin Smash</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<gender>female</gender>
+			<mouth>sponsor_selenag</mouth>
+			<hair>store_pumpkin_smash</hair>
+			<pants>store_pumpkin_smash</pants>
+			<shirt>store_pumpkin_smash</shirt>
+			<overshirt>store_pumpkin_smash</overshirt>
+		</look>
+	</looks>
+
+</item>

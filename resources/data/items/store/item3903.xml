@@ -1,0 +1,40 @@
+<item id="3903"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Jellyfish</value>
+		</text>
+		<!--<text id="storeInstructions">
+			<web>Tap space bar to activate&#10;this outfit's special action!</web>
+			<mobile>Tap ACTION to activate&#10;this outfit's special action!</mobile>
+		</text>-->
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<mouth>fan_jellyfish</mouth>
+			<pants>fan_jellyfish</pants>
+			<shirt>fan_jellyfish</shirt>
+				<facial>fan_jellyfish</facial>
+				<marks>fan_jellyfish</marks>
+				<hair>fan_jellyfish</hair>
+
+		</look>
+	</looks>
+
+</item>

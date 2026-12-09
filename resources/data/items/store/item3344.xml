@@ -1,0 +1,30 @@
+<item id="3344">
+		<type>store</type>
+		<subType>general</subType>
+
+	<buttons>
+			<btn>
+ 			<label>USE</label>
+				<actions>
+				<action type="applyLook" /> <!-- change tracking call -->
+			</actions>
+			</btn>
+		</buttons>
+
+		<textfields>
+		<text id="storeSubTitle">
+			<value>Monster Carnival Island</value>
+			</text>
+		<text id="storeTitle">
+			<value>Raven Swarm</value>
+			</text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" /><asset id="cardContent"/>
+		</assets>
+	<looks>
+		<look>
+			<item>raven_swarm</item>
+		</look>
+	</looks>
+</item>

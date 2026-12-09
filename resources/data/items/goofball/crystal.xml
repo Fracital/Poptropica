@@ -1,0 +1,18 @@
+<item id="matchbook">
+	<type>island</type>
+	<subType>goofball</subType>
+	<textfields>
+ 		<text>
+      		<value>Gray Crystal</value>
+    	</text>
+		<text id="instructions">
+			<value>Perfect size, perfect color!</value>
+			<size>18</size>
+			<y>111</y>
+		</text>
+  	</textfields>
+	<assets>
+  		<asset id="cardBack"/>
+    	<asset id="cardContent"/>
+    </assets>
+</item>

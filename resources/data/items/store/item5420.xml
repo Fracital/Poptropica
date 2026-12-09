@@ -1,0 +1,31 @@
+<item id="5421">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY</label>
+			<actions>
+				<action type="applyLook"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Star System Uniform</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<overshirt>mem_star_system</overshirt>
+			<pack>mem_star_system</pack>
+			<hair>mem_star_system</hair>
+		</look>
+	</looks> 
+	
+</item>

@@ -1,0 +1,36 @@
+<item id="3842"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Zombie Nerd</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<marks>store_zombie_nerd</marks>
+			<mouth>zombie_nerd</mouth>
+			<facial>store_zombie_nerd</facial>
+			<hair>store_zombie_nerd</hair>
+			<pants>store_zombie_nerd</pants>
+			<shirt>store_zombie_nerd</shirt>
+			<item>store_zombie_nerd</item>
+		</look>
+	</looks>
+
+</item>

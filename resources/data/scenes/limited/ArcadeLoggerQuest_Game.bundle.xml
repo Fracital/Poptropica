@@ -1,0 +1,68 @@
+<merged>
+
+<file path="/game.xml"><game>
+	<className>game.scene.template.ads.LoggerJumpGame</className>
+	<timerMax>5000</timerMax>
+	<mapGapX>240</mapGapX>
+	<mapGapY>180</mapGapY>
+	<playerJumpHeight>130</playerJumpHeight>
+	<xMapGenerationOffset>3</xMapGenerationOffset>
+	<yMapGenerationOffset>4</yMapGenerationOffset>
+	<yMapDeletionOffset>2</yMapDeletionOffset>
+	<platformWeight>81</platformWeight>
+	<blinkWeight>6</blinkWeight> 
+	<crumbleWeight>6</crumbleWeight>
+	<emptyPlatformWeight>5</emptyPlatformWeight>
+	<choosePopup>limited/ArcadeLoggerQuest/Choose.zip</choosePopup>
+	<fallWeight>5</fallWeight> 
+	<hazardWeight>2</hazardWeight>
+	<levelUpScore>-1</levelUpScore> <!-- -1 will be infinite play -->
+	<noneWeight>90</noneWeight>
+	<collectWeight>5</collectWeight>
+	<bonusWeight>5</bonusWeight>
+	<bgParallaxMultiplier>0.3</bgParallaxMultiplier>
+	<collectTimer>270</collectTimer>
+	<bonusTimer>630</bonusTimer>
+	<powerUpY>75</powerUpY>
+	<increment>1</increment>
+	<playerJumpTime>0.15</playerJumpTime>
+	<returnX>3300</returnX> <!-- game expects a value here -->
+	<returnY>575</returnY> <!-- game expects a value here -->
+</game></file>
+
+<file path="/sounds.xml"><sounds>
+	<sound type="music">
+		<asset loop="true" fade="true" exclusiveType="true">botbreaker.mp3</asset>
+	</sound>
+	<sound type="effects">
+		<asset exclusiveType="true" triggeredByEvent="jumping">jump_from_gravel_01.mp3</asset>
+		<asset exclusiveType="true" triggeredByEvent="collecting">coin_toss_04.mp3</asset>
+		<asset exclusiveType="true" triggeredByEvent="falling">fall_scream.mp3</asset>
+	</sound>
+</sounds></file>
+
+<file path="/scene.xml"><scene>
+	<sceneType>adinterior</sceneType>
+	<cameraLimits>
+		<left>0</left>
+		<top>0</top>
+		<right>960</right>
+		<bottom>540</bottom>
+	</cameraLimits>
+	<bounds>
+		<left>0</left>
+		<top>0</top>
+		<right>960</right>
+		<bottom>560</bottom> <!-- position of player at bottom -->
+	</bounds>
+	<data>game.xml,sounds.xml</data>
+	<layers>
+		<layer hit="true">
+			<asset>interactive.zip</asset>
+		</layer>
+	</layers>
+	<saveLocation>false</saveLocation>
+	<noCharacters>true</noCharacters>
+</scene></file>
+
+</merged>

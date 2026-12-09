@@ -1,0 +1,38 @@
+<item id="3844"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Will-o-Wisp</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<skinColor>0xdbe7f7</skinColor>
+			<hairColor>0x070707</hairColor>
+			<marks>store_willo_wisp</marks>
+			<mouth>sponsoredith</mouth>
+			<facial>store_willo_wisp</facial>
+			<hair>store_willo_wisp</hair>
+			<pants>store_willo_wisp</pants>
+			<shirt>store_willo_wisp</shirt>
+			<pack>store_willo_wisp</pack>
+		</look>
+	</looks>
+
+</item>

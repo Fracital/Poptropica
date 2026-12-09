@@ -1,0 +1,55 @@
+<item id="6153"> <!-- Change this card ID -->
+  	<type>pets</type>
+	<subType>general</subType>
+	
+	<conditionals>
+    	<conditional type="hasPetLook" />
+    </conditionals>
+    
+  	<buttons>
+   		<btn>
+ 			<index>0</index>
+			<conditional id="hasPetLook" isTrue="false"/>
+    		<label>USE</label>
+    		<actions>
+				<action type="applyLook">
+					<parameters>
+						<param id="pet">true</param>
+					</parameters>
+				</action>
+			</actions>
+  		</btn>
+  		<btn>
+  			<index>0</index>
+ 			<conditional id="hasPetLook" isTrue="true"/>
+    		<label>PUT AWAY</label>
+    		<actions>
+				<action type="removeLook">
+					<parameters>
+						<param id="pet">true</param>
+					</parameters>
+				</action>
+			</actions>
+  		</btn>
+  	</buttons>
+	
+  	<textfields>
+		<text id="storeSubTitle">
+			<value>Poptropica Pet</value>
+		</text>
+		<text id="storeTitle">
+			<value>Pom Pom Hat</value>
+		</text>
+  	</textfields>
+	
+  	<assets>
+		<asset id="cardBack"/>
+		<asset id="cardContent"/>
+  	</assets>
+   	
+  	<looks>
+	    <look> <!-- Only list what you want to change -->
+			<facial>pom_pom_hat</facial>
+		</look>
+	</looks> 
+</item>

@@ -1,0 +1,15 @@
+<item id="claretasToy">
+	<type>island</type>
+	<subType>hub</subType>
+	
+	<textfields>
+ 		<text id="title">
+			<value>Claretas Toy</value>
+		</text>
+	</textfields>
+
+	<assets>
+		<asset id="cardBack"/>
+		<asset id="cardContent"/>
+	</assets>
+</item>

@@ -1,0 +1,36 @@
+<item id="3830"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Navy Cardi</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<marks>store_navy_cardi</marks>
+			<mouth>ppromqueen1</mouth>
+			<facial>store_navy_cardi</facial>
+			<hair>store_navy_cardi</hair>
+			<pants>store_navy_cardi</pants>
+			<shirt>store_navy_cardi</shirt>
+			<overshirt>store_navy_cardi</overshirt>
+		</look>
+	</looks>
+
+</item>

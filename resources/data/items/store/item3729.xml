@@ -1,0 +1,47 @@
+<item id="3729"> <!-- Change this card ID -->
+	<type>custom</type>
+	<subType>general</subType>
+	
+	<buttons>
+		<btn>
+			<conditional id="hasLook" isTrue="false"/>
+			<label>USE</label>
+			<actions>
+				<action type="applyLook"/>
+			</actions>
+		</btn>
+		<btn>
+			<index>0</index>
+			<conditional id="hasLook" isTrue="true"/>
+			<label>PUT AWAY</label>
+			<actions>
+				<action type="removeLook"/>
+			</actions>
+		</btn>
+	</buttons>
+
+	<textfields>
+		<text id="storeTitle">
+			<value>Greek Growing God Power</value> <!-- Change this title -->
+		</text>
+		<text id="storeInstructions">
+			<web>Press SPACEBAR to grow!</web>
+			<mobile>Press action button to grow!</mobile>
+		</text>
+	</textfields>
+
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+
+	<conditionals>
+		<conditional type="hasLook" />
+	</conditionals>
+	
+	<looks>
+		<look>
+			<item>myth_grow</item>
+		</look>
+	</looks> 
+</item>

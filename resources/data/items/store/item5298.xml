@@ -1,0 +1,75 @@
+<item id="5298"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+	<contentClass> <!-- This displays avatar -->
+		<className>game.ui.card.CharacterContentView</className>
+		<parameters>
+			<param id="scale">0.6</param>
+			<param id="forceScale">true</param>
+		</parameters>
+		<y>-30</y>
+	</contentClass>
+	
+	
+	
+	<radiobuttons>
+		<btn>
+			<color>0x9f6f49</color>
+			<val>0</val>
+		</btn>
+		<btn>
+			<color>0xf4a9a6</color>
+			<val>1</val>
+		</btn>
+		<btn>
+			<color>0xb29797</color>
+			<val>2</val>
+		</btn>
+	</radiobuttons>
+  <buttons>
+  		<btn>
+  			<index>0</index>
+			<conditional id="hasLook" isTrue="false"/>
+    		<label>USE</label>
+    		<actions>
+				<action type="applyLook"/>
+			</actions>
+  		</btn>
+  		<btn>
+  			<index>0</index>
+ 			<conditional id="hasLook" isTrue="true"/>
+    		<label>PUT AWAY</label>
+    		<actions>
+				<action type="removeLook"/>
+			</actions>
+  		</btn>
+  	</buttons>
+	
+  	<textfields>
+		<text id="storeTitle">
+			<value>Furry Purse Pack</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+	</assets>
+
+	<conditionals>
+    	<conditional type="hasLook" />
+    </conditionals>
+	
+	<looks>
+		<look> <!-- Only list what you want to change -->
+			<overshirt>mem_bear_purse</overshirt>
+		</look>
+		<look> <!-- Only list what you want to change -->
+			<overshirt>mem_bunny_purse</overshirt>
+		</look>
+		<look> <!-- Only list what you want to change -->
+			<overshirt>mem_kitten_purse</overshirt>
+		</look>
+	</looks>
+
+</item>

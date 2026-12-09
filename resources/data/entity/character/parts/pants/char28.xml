@@ -1,0 +1,9 @@
+<part>
+	<id>char28</id>
+	<type>pants</type>
+	<gender>female</gender>
+	<hide>
+		<part>leg1</part>
+		<part>leg2</part>
+	</hide>
+</part>

@@ -1,0 +1,91 @@
+<item id="ameliaCargo">
+	<type>island</type>
+	<subType>hub</subType>
+	
+	<contentClass>
+		<className>game.ui.card.MultiFrameContentView</className>
+		<parameters>
+			<param>items/hub/ameliaCargo.zip</param>
+		</parameters>
+	</contentClass>
+	
+	<textfields>
+ 		<text id="title">
+			<conditional id="hasCargo" isTrue="true"/>
+			<value>Lost Cargo</value>
+		</text>
+		<text id="instructions">
+			<conditional id="hasCargo" isTrue="true"/>
+			<value>Return to Amelia in her home.</value>
+			<size>18</size>
+			<y>111</y>
+		</text>
+		<text id="title">
+			<conditional id="hasCargo" isTrue="false"/>
+			<value>Cargo Note</value>
+		</text>
+		<text id="instructions">
+			<conditional id="hasCargo" isTrue="false"/>
+			<value>Find on Survival Island.</value>
+			<size>18</size>
+			<y>100</y>
+		</text>
+	</textfields>
+
+	<buttons>
+		<btn>
+			<conditional id="onSurvival" isTrue="false"/>
+			<label>Go There</label>
+			<actions>
+				<action type="loadScene">
+					<conditional id="hasCargo" isTrue="true"/>
+					<parameters>
+						<param id="className">game.scenes.hub.ameliaHouse.AmeliaHouse</param>
+					</parameters>
+				</action>
+				<action type="loadScene">
+					<conditional id="hasCargo" isTrue="false"/>
+					<parameters>
+						<param id="className">game.scenes.survival1.crashLanding.CrashLanding</param>
+					</parameters>
+				</action>
+			</actions>
+		</btn>
+		<btn>
+			<label>Go There</label>
+			<conditional id="hasCargo" isTrue="true"/>
+			<actions>
+				<action type="loadScene">
+					<parameters>
+						<param id="className">game.scenes.hub.ameliaHouse.AmeliaHouse</param>
+					</parameters>
+				</action>
+			</actions>
+		</btn>
+	</buttons>
+
+	<conditionals>
+		<conditional type="checkEvents" id="hasNote">
+			<parameters>
+				<param id="event">start_amelias_quest</param>
+				<param id="true">note</param>
+			</parameters>
+		</conditional>
+		<conditional type="inIsland" id="onSurvival">
+			<parameters>
+				<param id="event">survival1</param>
+				<param id="true">note</param>
+			</parameters>
+		</conditional>
+		<conditional type="checkEvents" id="hasCargo">
+			<parameters>
+				<param id="event">got_cargo</param>
+				<param id="true">cargo</param>
+			</parameters>
+		</conditional>
+	</conditionals>
+	
+	<assets>
+		<asset id="cardBack"/>
+	</assets>
+</item>

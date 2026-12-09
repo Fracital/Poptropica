@@ -1,0 +1,32 @@
+<item id="5424">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>New Sheriff Outfit</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<facial>mem_new_sheriff</facial>
+			<hair>mem_new_sheriff</hair>
+			<shirt>mem_new_sheriff</shirt>
+			<pants>mem_new_sheriff</pants>
+		</look>
+	</looks> 
+	
+</item>

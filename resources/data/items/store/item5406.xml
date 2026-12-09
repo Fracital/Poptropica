@@ -1,0 +1,32 @@
+<item id="5406">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY LOOK</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>White Phantom Rogue</value>
+				<size>12</size>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<facial>mem_white_phantom_rogue</facial>
+			<overshirt>mem_white_phantom_rogue</overshirt>
+			<pack>mem_white_phantom_rogue</pack>
+		</look>
+	</looks> 
+	
+</item>

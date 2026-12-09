@@ -1,0 +1,29 @@
+<item id="5422">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY</label>
+			<actions>
+				<action type="applyLook"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Star System Goggles</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<facial>mem_star_system</facial>
+		</look>
+	</looks> 
+	
+</item>

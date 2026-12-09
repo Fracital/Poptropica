@@ -1,0 +1,36 @@
+<part>
+	<id>goofball_flyingfred</id>
+	<type>item</type>
+	<costumizable>false</costumizable>
+	<notPrintable>true</notPrintable>
+	<specialAbility>
+		<triggerable>true</triggerable>
+		<useButton>true</useButton>
+		<actions>
+			<actionChain id="before_actions">
+				<action class="AnimationAction" noWait="true" lockInput="true">
+					<parameters>
+						<param id="char" type="entity">player</param>
+						<param id="animationClass" type="class">game.data.animation.entity.character.Drink</param>
+					</parameters>
+				</action>
+			<action class="AudioAction" startDelay=".2" lockInput="true">
+					<parameters>
+						<param id="target" type="entity">player</param> 
+						<param id="soundUrl" type="string">effects/soft_bite_01.mp3</param> 
+					</parameters>
+				</action>
+				
+				<action class="TweenNPCSAction" startDelay=".5"lockInput="true">
+					<parameters>
+						<param id="duration" type="Number">3</param>
+						<param id="height" type="Number">200</param>
+						<param id="includePlayer" type="boolean">true</param>
+						<param id="onlyPlayer" type="boolean">true</param>
+						<param id="lockMotion" type="boolean">true</param>
+					</parameters>
+				</action>
+			</actionChain>
+		</actions>
+	</specialAbility>
+</part>

@@ -1,0 +1,35 @@
+<item id="3854"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Cool Autumn</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<marks>ppromqueen1</marks>
+			<mouth>sponsor_selenag</mouth>
+			<hair>store_cool_autumn</hair>
+			<pants>store_cool_autumn</pants>
+			<shirt>store_cool_autumn</shirt>
+
+		</look>
+	</looks>
+
+</item>

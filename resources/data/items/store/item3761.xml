@@ -1,0 +1,35 @@
+<item id="3761">
+		<type>store</type>
+		<subType>general</subType>
+	
+	<buttons>
+			<btn>
+			<index>0</index>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+		</buttons>
+
+		<textfields>
+		<text id="storeTitle">
+			<value>Fitness Fun</value>
+			 </text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent"/>
+	</assets>
+
+	<looks>
+		<look>
+		  <mouth>sponsorheatherg</mouth>
+  <hair>store_fitness_fun</hair>
+  <shirt>store_fitness_fun</shirt>
+  <pants>july_surfer</pants>
+  <item>store_fitness_fun</item>
+		</look>
+	</looks> 
+</item>

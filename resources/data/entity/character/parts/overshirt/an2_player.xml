@@ -1,0 +1,9 @@
+<part>
+	<id>an2_player</id>
+	<type>overshirt</type>
+	<costumizable>false</costumizable>
+	<hide>
+		<part>shirt</part>
+		<part>overpants</part>
+	</hide>
+</part>

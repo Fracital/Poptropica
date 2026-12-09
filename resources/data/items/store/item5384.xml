@@ -1,0 +1,31 @@
+<item id="5384">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY LOOK</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Reindeer</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<hair>mem_reindeer</hair>
+			<marks>mem_reindeer</marks>
+			<overshirt>mem_reindeer</overshirt>
+		</look>
+	</looks> 
+	
+</item>

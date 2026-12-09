@@ -1,0 +1,13 @@
+<part>
+	<id>char41</id>
+	<type>pants</type>
+	<gender>female</gender>
+	<colors>
+		<color id="pantsColor">0x16296D</color>
+	</colors>
+	<colorables>
+		<colorable id="pantsColor">
+			<clip instanceName="colorShape1"/>
+		</colorable>
+	</colorables>
+</part>

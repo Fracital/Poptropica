@@ -1,0 +1,706 @@
+
+<Animation name="upperCutSlash" interrupt="false">
+
+	<events>
+		
+		<FrameData index="0" label="upperCutSlash">
+			<FrameEvent method="setPart">
+				<param>mouth</param>
+				<param>angry</param>
+			</FrameEvent>
+			<!--<FrameEvent method="setPart">
+				<param>item</param>
+				<param>1</param>
+			</FrameEvent>-->
+		</FrameData>
+		
+		<FrameData index="4" label="trigger">
+			<FrameEvent method="setPart">
+				<param>mouth</param>
+				<param>angry</param>
+			</FrameEvent>
+			<!--<FrameEvent method="setPart">
+				<param>item</param>
+				<param>1</param>
+			</FrameEvent>-->
+		</FrameData>
+		
+		<FrameData index="52">
+			<FrameEvent method="stop"/>
+		</FrameData>
+		
+	</events>
+
+	<parts>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="27.65" x="27.45" scaleY="1" instanceName="hand1" symbolName="parts/Hand">
+					<dimensions>
+						<geom:Rectangle top="-10.6" height="21.2" left="-10.6" width="21.2"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="45.65" x="-14.7"/>
+			<Keyframe index="3" y="73.05" x="-23.55"/>
+			<Keyframe index="4" y="82.2" x="-26.5"/>
+			<Keyframe index="5" y="-175" x="-159.75"/>
+			<Keyframe rotation="-14.3" index="6" y="-223" x="-127.95"/>
+			<Keyframe index="7" y="-229.9" x="-101.55"/>
+			<Keyframe index="8" y="-250.25" x="-22.4"/>
+			<Keyframe index="9" y="-205.8" x="35.95"/>
+			<Keyframe index="10" y="-215.5" x="29"/>
+			<Keyframe index="11" y="-215.45" x="29"/>
+			<Keyframe index="12" y="-215.45" x="29"/>
+			<Keyframe index="13" y="-215.45" x="29"/>
+			<Keyframe index="14" y="-215.45" x="29"/>
+			<Keyframe index="15" y="-215.5" x="29"/>
+			<Keyframe rotation="0" index="16" y="-225.7" x="50.4"/>
+			<Keyframe index="17" y="-224.7" x="-45.45"/>
+			<Keyframe index="18" y="-166.2" x="-88.35"/>
+			<Keyframe index="19" y="-72.5" x="-72.05"/>
+			<Keyframe index="20" y="-30.25" x="-61.2"/>
+			<Keyframe index="21" y="67.25" x="0"/>
+			<Keyframe index="22" y="67.25" x="0"/>
+			<Keyframe index="23" y="67.25" x="0"/>
+			<Keyframe index="24" y="67.25" x="0"/>
+			<Keyframe index="25" y="67.25" x="0"/>
+			<Keyframe index="26" y="67.25" x="0"/>
+			<Keyframe index="27" y="67.25" x="0"/>
+			<Keyframe index="28" y="67.25" x="0"/>
+			<Keyframe index="29" y="67.25" x="0"/>
+			<Keyframe index="30" y="67.25" x="0"/>
+			<Keyframe index="31" y="67.25" x="0"/>
+			<Keyframe index="32" y="67.25" x="0"/>
+			<Keyframe index="33" y="67.25" x="0"/>
+			<Keyframe index="34" y="67.25" x="0"/>
+			<Keyframe index="35" y="67.25" x="0"/>
+			<Keyframe index="36" y="67.25" x="0"/>
+			<Keyframe index="37" y="67.25" x="0"/>
+			<Keyframe index="38" y="67.25" x="0"/>
+			<Keyframe index="39" y="67.25" x="0"/>
+			<Keyframe index="40" y="67.25" x="0"/>
+			<Keyframe index="41" y="66.5" x="0"/>
+			<Keyframe index="42" y="64.05" x="0"/>
+			<Keyframe index="43" y="59.65" x="0"/>
+			<Keyframe index="44" y="54.35" x="0"/>
+			<Keyframe index="45" y="51.65" x="0"/>
+			<Keyframe index="46" y="43.5" x="0"/>
+			<Keyframe index="47" y="36.15" x="0"/>
+			<Keyframe index="48" y="29.65" x="0"/>
+			<Keyframe index="49" y="23.95" x="0"/>
+			<Keyframe index="50" y="19.05" x="0"/>
+			<Keyframe index="51" y="14.95" x="0"/>
+			<Keyframe index="52" y="11.7" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-32.7" x="27.9" scaleY="1" instanceName="arm1" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="43.7" x="-2.25"/>
+			<Keyframe index="3" y="69.95" x="-3.6"/>
+			<Keyframe index="4" y="78.7" x="-4.05"/>
+			<Keyframe index="5" y="-3.45" x="-18.45"/>
+			<Keyframe index="6" y="-65.05" x="12.3"/>
+			<Keyframe index="7" y="-78.65" x="12.3"/>
+			<Keyframe index="8" y="-92.25" x="12.3"/>
+			<Keyframe index="9" y="-86.4" x="12.3"/>
+			<Keyframe index="10" y="-80.55" x="12.3"/>
+			<Keyframe index="11" y="-82.3" x="14.9"/>
+			<Keyframe index="12" y="-84" x="17.45"/>
+			<Keyframe index="13" y="-85.75" x="20.05"/>
+			<Keyframe index="14" y="-87.5" x="22.6"/>
+			<Keyframe index="15" y="-89.2" x="25.2"/>
+			<Keyframe index="16" y="-90.95" x="27.75"/>
+			<Keyframe index="17" y="-82.1" x="26.55"/>
+			<Keyframe index="18" y="-27.9" x="23.25"/>
+			<Keyframe index="19" y="-12.9" x="15.6"/>
+			<Keyframe index="20" y="27.85" x="7.2"/>
+			<Keyframe index="21" y="56.5" x="7.2"/>
+			<Keyframe index="22" y="56.5" x="7.2"/>
+			<Keyframe index="23" y="56.5" x="7.2"/>
+			<Keyframe index="24" y="56.5" x="7.2"/>
+			<Keyframe index="25" y="56.5" x="7.2"/>
+			<Keyframe index="26" y="56.5" x="7.2"/>
+			<Keyframe index="27" y="56.5" x="7.2"/>
+			<Keyframe index="28" y="56.5" x="7.2"/>
+			<Keyframe index="29" y="56.5" x="7.2"/>
+			<Keyframe index="30" y="56.5" x="7.2"/>
+			<Keyframe index="31" y="56.5" x="7.2"/>
+			<Keyframe index="32" y="56.5" x="7.2"/>
+			<Keyframe index="33" y="56.5" x="7.2"/>
+			<Keyframe index="34" y="56.5" x="7.2"/>
+			<Keyframe index="35" y="56.5" x="7.2"/>
+			<Keyframe index="36" y="56.5" x="7.2"/>
+			<Keyframe index="37" y="56.5" x="7.2"/>
+			<Keyframe index="38" y="56.5" x="7.2"/>
+			<Keyframe index="39" y="56.5" x="7.2"/>
+			<Keyframe index="40" y="56.5" x="7.2"/>
+			<Keyframe index="41" y="56.05" x="7.15"/>
+			<Keyframe index="42" y="54.75" x="7"/>
+			<Keyframe index="43" y="52.65" x="6.7"/>
+			<Keyframe index="44" y="49.7" x="6.35"/>
+			<Keyframe index="45" y="45.95" x="5.85"/>
+			<Keyframe index="46" y="41.5" x="5.3"/>
+			<Keyframe index="47" y="36.25" x="4.6"/>
+			<Keyframe index="48" y="30.35" x="3.85"/>
+			<Keyframe index="49" y="23.7" x="3"/>
+			<Keyframe index="50" y="16.4" x="2.1"/>
+			<Keyframe index="51" y="8.5" x="1.1"/>
+			<Keyframe index="52" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-63.5" x="10.45" scaleY="1" instanceName="neck" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="80.6" x="-27.1"/>
+			<Keyframe index="3" y="129" x="-43.35"/>
+			<Keyframe index="4" y="145.1" x="-48.75"/>
+			<Keyframe index="5" y="56.8" x="-19.1"/>
+			<Keyframe index="6" y="-64.05" x="5.5"/>
+			<Keyframe index="7" y="-79.6" x="5.5"/>
+			<Keyframe index="8" y="-95.15" x="5.5"/>
+			<Keyframe index="9" y="-89.3" x="5.5"/>
+			<Keyframe index="10" y="-83.45" x="5.5"/>
+			<Keyframe index="11" y="-84.25" x="9.8"/>
+			<Keyframe index="12" y="-85.1" x="14.1"/>
+			<Keyframe index="13" y="-85.9" x="18.4"/>
+			<Keyframe index="14" y="-86.7" x="22.7"/>
+			<Keyframe index="15" y="-87.55" x="27"/>
+			<Keyframe index="16" y="-88.35" x="31.3"/>
+			<Keyframe index="17" y="-60.5" x="23.05"/>
+			<Keyframe index="18" y="-34.55" x="10.35"/>
+			<Keyframe index="19" y="-5.8" x="-3.65"/>
+			<Keyframe index="20" y="52.2" x="-3.25"/>
+			<Keyframe index="21" y="95.45" x="-5.4"/>
+			<Keyframe index="22" y="95.45" x="-5.4"/>
+			<Keyframe index="23" y="95.45" x="-5.4"/>
+			<Keyframe index="24" y="95.45" x="-5.4"/>
+			<Keyframe index="25" y="95.45" x="-5.4"/>
+			<Keyframe index="26" y="95.45" x="-5.4"/>
+			<Keyframe index="27" y="95.45" x="-5.4"/>
+			<Keyframe index="28" y="95.45" x="-5.4"/>
+			<Keyframe index="29" y="95.45" x="-5.4"/>
+			<Keyframe index="30" y="95.45" x="-5.4"/>
+			<Keyframe index="31" y="95.45" x="-5.4"/>
+			<Keyframe index="32" y="95.45" x="-5.4"/>
+			<Keyframe index="33" y="95.45" x="-5.4"/>
+			<Keyframe index="34" y="95.45" x="-5.4"/>
+			<Keyframe index="35" y="95.45" x="-5.4"/>
+			<Keyframe index="36" y="95.45" x="-5.4"/>
+			<Keyframe index="37" y="95.45" x="-5.4"/>
+			<Keyframe index="38" y="95.45" x="-5.4"/>
+			<Keyframe index="39" y="95.45" x="-5.4"/>
+			<Keyframe index="40" y="95.45" x="-5.4"/>
+			<Keyframe index="41" y="94.25" x="-5.5"/>
+			<Keyframe index="42" y="90.75" x="-5.8"/>
+			<Keyframe index="43" y="85.25" x="-6.3"/>
+			<Keyframe index="44" y="77.95" x="-7"/>
+			<Keyframe index="45" y="69.35" x="-7.75"/>
+			<Keyframe index="46" y="59.95" x="-8.6"/>
+			<Keyframe index="47" y="50.3" x="-9.45"/>
+			<Keyframe index="48" y="41.1" x="-10.3"/>
+			<Keyframe index="49" y="32.9" x="-11.05"/>
+			<Keyframe index="50" y="26.45" x="-11.65"/>
+			<Keyframe index="51" y="22.2" x="-12"/>
+			<Keyframe index="52" y="20.7" x="-12.15"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="103.25" x="44.35" scaleY="1" instanceName="foot1" symbolName="parts/Foot">
+					<dimensions>
+						<geom:Rectangle top="-6.15" height="12.7" left="-37.95" width="41.3"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.48425196850393704" x="0.9188861985472156"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="0" x="0"/>
+			<Keyframe index="3" y="0" x="0"/>
+			<Keyframe index="4" y="0" x="0"/>
+			<Keyframe rotation="-35.6" index="5" y="-31.95" x="1.4"/>
+			<Keyframe rotation="-113.9" index="6" y="-89.05" x="-4.35"/>
+			<Keyframe rotation="-107.1" index="7" y="-102.7" x="-4.35"/>
+			<Keyframe rotation="-100.6" index="8" y="-116.25" x="-4.35"/>
+			<Keyframe rotation="-100.5" index="9" y="-110.4" x="-4.3"/>
+			<Keyframe rotation="-100.6" index="10" y="-104.55" x="-4.35"/>
+			<Keyframe rotation="-102.3" index="11" y="-102.8" x="-6.5"/>
+			<Keyframe rotation="-104" index="12" y="-100.95" x="-8.6"/>
+			<Keyframe rotation="-105.8" index="13" y="-99.1" x="-10.65"/>
+			<Keyframe rotation="-107.5" index="14" y="-97.3" x="-12.8"/>
+			<Keyframe rotation="-109.3" index="15" y="-95.5" x="-14.95"/>
+			<Keyframe rotation="-111" index="16" y="-93.7" x="-17"/>
+			<Keyframe rotation="-135.9" index="17" y="-84.75" x="37.5"/>
+			<Keyframe rotation="-136.6" index="18" y="-76.2" x="31.6"/>
+			<Keyframe rotation="-137.4" index="19" y="-66.7" x="25"/>
+			<Keyframe rotation="-72.2" index="20" y="-35.05" x="48.45"/>
+			<Keyframe rotation="0" index="21" y="0" x="74.35"/>
+			<Keyframe index="22" y="0" x="74.35"/>
+			<Keyframe index="23" y="0" x="74.35"/>
+			<Keyframe index="24" y="0" x="74.35"/>
+			<Keyframe index="25" y="0" x="74.35"/>
+			<Keyframe index="26" y="0" x="74.35"/>
+			<Keyframe index="27" y="0" x="74.35"/>
+			<Keyframe index="28" y="0" x="74.35"/>
+			<Keyframe index="29" y="0" x="74.35"/>
+			<Keyframe index="30" y="0" x="74.35"/>
+			<Keyframe index="31" y="0" x="74.35"/>
+			<Keyframe index="32" y="0" x="74.35"/>
+			<Keyframe index="33" y="0" x="74.35"/>
+			<Keyframe index="34" y="0" x="74.35"/>
+			<Keyframe index="35" y="0" x="74.35"/>
+			<Keyframe index="36" y="0" x="74.35"/>
+			<Keyframe index="37" y="0" x="74.35"/>
+			<Keyframe index="38" y="0" x="74.35"/>
+			<Keyframe index="39" y="0" x="74.35"/>
+			<Keyframe index="40" y="0" x="74.35"/>
+			<Keyframe rotation="-3.5" index="41" y="-2.15" x="70.95"/>
+			<Keyframe rotation="-12.8" index="42" y="-7.7" x="61.9"/>
+			<Keyframe rotation="-24.8" index="43" y="-14.85" x="50.25"/>
+			<Keyframe rotation="-35.1" index="44" y="-21.05" x="40.3"/>
+			<Keyframe rotation="-39.4" index="45" y="-23.6" x="36.15"/>
+			<Keyframe rotation="-27.8" index="46" y="-18.15" x="27.65"/>
+			<Keyframe rotation="-3.8" index="47" y="-6.55" x="9.9"/>
+			<Keyframe rotation="9.5" index="48" y="0" x="0"/>
+			<Keyframe rotation="8.5" index="49" y="0.05" x="0"/>
+			<Keyframe rotation="4.8" index="50" y="0" x="0.05"/>
+			<Keyframe rotation="0.8" index="51" y="0" x="-0.05"/>
+			<Keyframe rotation="0" index="52" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="36.2" x="33.95" scaleY="1" instanceName="leg1" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="19" x="0.6"/>
+			<Keyframe index="3" y="30.4" x="0.95"/>
+			<Keyframe index="4" y="34.2" x="1.05"/>
+			<Keyframe index="5" y="-18.55" x="7.9"/>
+			<Keyframe index="6" y="-68.1" x="-8.5"/>
+			<Keyframe index="7" y="-81.7" x="-8.5"/>
+			<Keyframe index="8" y="-95.3" x="-8.5"/>
+			<Keyframe index="9" y="-89.45" x="-8.5"/>
+			<Keyframe index="10" y="-83.6" x="-8.5"/>
+			<Keyframe index="11" y="-88.35" x="-7.9"/>
+			<Keyframe index="12" y="-93.1" x="-7.3"/>
+			<Keyframe index="13" y="-97.8" x="-6.7"/>
+			<Keyframe index="14" y="-102.55" x="-6.15"/>
+			<Keyframe index="15" y="-107.3" x="-5.55"/>
+			<Keyframe index="16" y="-112.05" x="-4.95"/>
+			<Keyframe index="17" y="-90.9" x="12.6"/>
+			<Keyframe index="18" y="-42.25" x="23.2"/>
+			<Keyframe index="19" y="-34.2" x="23.25"/>
+			<Keyframe index="20" y="11.4" x="23.15"/>
+			<Keyframe index="21" y="25.45" x="28"/>
+			<Keyframe index="22" y="25.45" x="28"/>
+			<Keyframe index="23" y="25.45" x="28"/>
+			<Keyframe index="24" y="25.45" x="28"/>
+			<Keyframe index="25" y="25.45" x="28"/>
+			<Keyframe index="26" y="25.45" x="28"/>
+			<Keyframe index="27" y="25.45" x="28"/>
+			<Keyframe index="28" y="25.45" x="28"/>
+			<Keyframe index="29" y="25.45" x="28"/>
+			<Keyframe index="30" y="25.45" x="28"/>
+			<Keyframe index="31" y="25.45" x="28"/>
+			<Keyframe index="32" y="25.45" x="28"/>
+			<Keyframe index="33" y="25.45" x="28"/>
+			<Keyframe index="34" y="25.45" x="28"/>
+			<Keyframe index="35" y="25.45" x="28"/>
+			<Keyframe index="36" y="25.45" x="28"/>
+			<Keyframe index="37" y="25.45" x="28"/>
+			<Keyframe index="38" y="25.45" x="28"/>
+			<Keyframe index="39" y="25.45" x="28"/>
+			<Keyframe index="40" y="25.45" x="28"/>
+			<Keyframe index="41" y="25.05" x="27.55"/>
+			<Keyframe index="42" y="23.85" x="26.25"/>
+			<Keyframe index="43" y="21.95" x="24.15"/>
+			<Keyframe index="44" y="19.5" x="21.45"/>
+			<Keyframe index="45" y="16.55" x="18.25"/>
+			<Keyframe index="46" y="13.35" x="14.7"/>
+			<Keyframe index="47" y="10.1" x="11.1"/>
+			<Keyframe index="48" y="6.95" x="7.65"/>
+			<Keyframe index="49" y="4.15" x="4.6"/>
+			<Keyframe index="50" y="1.95" x="2.15"/>
+			<Keyframe index="51" y="0.5" x="0.55"/>
+			<Keyframe index="52" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-1.1" x="8.65" scaleY="1" instanceName="body" symbolName="parts/Torso">
+					<dimensions>
+						<geom:Rectangle top="-46.2" height="92.6" left="-36.25" width="74.45"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.4989200863930886" x="0.4869039623908663"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe rotation="-10.6" index="2" y="27.1" x="-4.45"/>
+			<Keyframe rotation="-17.1" index="3" y="43.4" x="-7.1"/>
+			<Keyframe rotation="-19.3" index="4" y="48.8" x="-8"/>
+			<Keyframe rotation="-24.6" index="5" y="-3.9" x="-6.95"/>
+			<Keyframe rotation="27.3" index="6" y="-73" x="4.25"/>
+			<Keyframe index="7" y="-86.6" x="4.2"/>
+			<Keyframe index="8" y="-100.2" x="4.25"/>
+			<Keyframe index="9" y="-94.3" x="4.25"/>
+			<Keyframe index="10" y="-88.5" x="4.25"/>
+			<Keyframe rotation="29.3" index="11" y="-92.55" x="6.3"/>
+			<Keyframe rotation="31.3" index="12" y="-96.6" x="8.3"/>
+			<Keyframe rotation="33.1" index="13" y="-100.7" x="10.3"/>
+			<Keyframe rotation="35.1" index="14" y="-104.7" x="12.3"/>
+			<Keyframe rotation="37.1" index="15" y="-108.85" x="14.35"/>
+			<Keyframe rotation="39.1" index="16" y="-112.9" x="16.35"/>
+			<Keyframe rotation="27.8" index="17" y="-88.65" x="17.7"/>
+			<Keyframe rotation="4.3" index="18" y="-37.4" x="20.75"/>
+			<Keyframe rotation="-8.8" index="19" y="-20.8" x="16.45"/>
+			<Keyframe index="20" y="25.9" x="16.45"/>
+			<Keyframe rotation="-34.4" index="21" y="53.15" x="16.45"/>
+			<Keyframe rotation="-34.3" index="22" y="53.1" x="16.4"/>
+			<Keyframe index="23" y="53.1" x="16.4"/>
+			<Keyframe index="24" y="53.1" x="16.4"/>
+			<Keyframe index="25" y="53.1" x="16.4"/>
+			<Keyframe index="26" y="53.1" x="16.4"/>
+			<Keyframe index="27" y="53.1" x="16.4"/>
+			<Keyframe index="28" y="53.1" x="16.4"/>
+			<Keyframe index="29" y="53.1" x="16.4"/>
+			<Keyframe index="30" y="53.1" x="16.4"/>
+			<Keyframe index="31" y="53.1" x="16.4"/>
+			<Keyframe index="32" y="53.1" x="16.4"/>
+			<Keyframe index="33" y="53.1" x="16.4"/>
+			<Keyframe index="34" y="53.1" x="16.4"/>
+			<Keyframe index="35" y="53.1" x="16.4"/>
+			<Keyframe index="36" y="53.1" x="16.4"/>
+			<Keyframe index="37" y="53.1" x="16.4"/>
+			<Keyframe index="38" y="53.1" x="16.4"/>
+			<Keyframe index="39" y="53.1" x="16.4"/>
+			<Keyframe rotation="-34.4" index="40" y="53.15" x="16.45"/>
+			<Keyframe rotation="-32.8" index="41" y="50.8" x="15.7"/>
+			<Keyframe rotation="-30.6" index="42" y="47.4" x="14.65"/>
+			<Keyframe rotation="-27.6" index="43" y="42.75" x="13.25"/>
+			<Keyframe rotation="-24.1" index="44" y="37.25" x="11.6"/>
+			<Keyframe rotation="-20.1" index="45" y="31.2" x="9.65"/>
+			<Keyframe rotation="-16" index="46" y="24.9" x="7.75"/>
+			<Keyframe rotation="-12" index="47" y="18.5" x="5.8"/>
+			<Keyframe rotation="-8.1" index="48" y="12.6" x="3.9"/>
+			<Keyframe rotation="-4.8" index="49" y="7.5" x="2.35"/>
+			<Keyframe rotation="-2.3" index="50" y="3.45" x="1.15"/>
+			<Keyframe rotation="-0.5" index="51" y="0.85" x="0.35"/>
+			<Keyframe rotation="0" index="52" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="99.85" x="-6.65" scaleY="1" instanceName="foot2" symbolName="parts/Foot">
+					<dimensions>
+						<geom:Rectangle top="-6.15" height="12.7" left="-37.95" width="41.3"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.48425196850393704" x="0.9188861985472156"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="0" x="0"/>
+			<Keyframe index="3" y="0" x="0"/>
+			<Keyframe index="4" y="0" x="0"/>
+			<Keyframe index="5" y="0" x="0"/>
+			<Keyframe rotation="-36.9" index="6" y="-135.65" x="-66.4"/>
+			<Keyframe rotation="-21.3" index="7" y="-149.2" x="-66.35"/>
+			<Keyframe rotation="-5.8" index="8" y="-162.85" x="-66.4"/>
+			<Keyframe index="9" y="-157" x="-66.45"/>
+			<Keyframe index="10" y="-151.15" x="-66.4"/>
+			<Keyframe rotation="-7.8" index="11" y="-150.15" x="-60.25"/>
+			<Keyframe rotation="-10" index="12" y="-149.15" x="-54.05"/>
+			<Keyframe rotation="-12.1" index="13" y="-148.1" x="-47.95"/>
+			<Keyframe rotation="-14.3" index="14" y="-147.1" x="-41.8"/>
+			<Keyframe rotation="-16.3" index="15" y="-146.15" x="-35.65"/>
+			<Keyframe rotation="-18.5" index="16" y="-145.1" x="-29.5"/>
+			<Keyframe rotation="-13.8" index="17" y="-132.3" x="-27.35"/>
+			<Keyframe rotation="-2" index="18" y="-100.7" x="-22.15"/>
+			<Keyframe rotation="10.3" index="19" y="-66.85" x="-16.45"/>
+			<Keyframe rotation="16.1" index="20" y="-51.6" x="-13.9"/>
+			<Keyframe rotation="0" index="21" y="0" x="0"/>
+			<Keyframe index="22" y="0" x="0"/>
+			<Keyframe index="23" y="0" x="0"/>
+			<Keyframe index="24" y="0" x="0"/>
+			<Keyframe index="25" y="0" x="0"/>
+			<Keyframe index="26" y="0" x="0"/>
+			<Keyframe index="27" y="0" x="0"/>
+			<Keyframe index="28" y="0" x="0"/>
+			<Keyframe index="29" y="0" x="0"/>
+			<Keyframe index="30" y="0" x="0"/>
+			<Keyframe index="31" y="0" x="0"/>
+			<Keyframe index="32" y="0" x="0"/>
+			<Keyframe index="33" y="0" x="0"/>
+			<Keyframe index="34" y="0" x="0"/>
+			<Keyframe index="35" y="0" x="0"/>
+			<Keyframe index="36" y="0" x="0"/>
+			<Keyframe index="37" y="0" x="0"/>
+			<Keyframe index="38" y="0" x="0"/>
+			<Keyframe index="39" y="0" x="0"/>
+			<Keyframe index="40" y="0" x="0"/>
+			<Keyframe index="41" y="0" x="0"/>
+			<Keyframe index="42" y="0" x="0"/>
+			<Keyframe index="43" y="0" x="0"/>
+			<Keyframe index="44" y="0" x="0"/>
+			<Keyframe index="45" y="0" x="0"/>
+			<Keyframe index="46" y="0" x="0"/>
+			<Keyframe index="47" y="0" x="0"/>
+			<Keyframe index="48" y="0" x="0"/>
+			<Keyframe index="49" y="0" x="0"/>
+			<Keyframe index="50" y="0" x="0"/>
+			<Keyframe index="51" y="0" x="0"/>
+			<Keyframe index="52" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="31.25" x="-15.45" scaleY="1" instanceName="leg2" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="28.65" x="2.3"/>
+			<Keyframe index="3" y="45.85" x="3.7"/>
+			<Keyframe index="4" y="51.6" x="4.15"/>
+			<Keyframe index="5" y="7.65" x="19.4"/>
+			<Keyframe index="6" y="-82.45" x="-3.55"/>
+			<Keyframe index="7" y="-96.05" x="-3.55"/>
+			<Keyframe index="8" y="-109.65" x="-3.55"/>
+			<Keyframe index="9" y="-103.8" x="-3.55"/>
+			<Keyframe index="10" y="-97.95" x="-3.55"/>
+			<Keyframe index="11" y="-101.75" x="-1.85"/>
+			<Keyframe index="12" y="-105.55" x="-0.15"/>
+			<Keyframe index="13" y="-109.35" x="1.55"/>
+			<Keyframe index="14" y="-113.2" x="3.2"/>
+			<Keyframe index="15" y="-117" x="4.9"/>
+			<Keyframe index="16" y="-120.8" x="6.6"/>
+			<Keyframe index="17" y="-95.25" x="11.65"/>
+			<Keyframe index="18" y="-36.85" x="25"/>
+			<Keyframe index="19" y="-13.5" x="31.85"/>
+			<Keyframe index="20" y="32.1" x="30.45"/>
+			<Keyframe index="21" y="57.25" x="42.25"/>
+			<Keyframe index="22" y="57.25" x="42.25"/>
+			<Keyframe index="23" y="57.25" x="42.25"/>
+			<Keyframe index="24" y="57.25" x="42.25"/>
+			<Keyframe index="25" y="57.25" x="42.25"/>
+			<Keyframe index="26" y="57.25" x="42.25"/>
+			<Keyframe index="27" y="57.25" x="42.25"/>
+			<Keyframe index="28" y="57.25" x="42.25"/>
+			<Keyframe index="29" y="57.25" x="42.25"/>
+			<Keyframe index="30" y="57.25" x="42.25"/>
+			<Keyframe index="31" y="57.25" x="42.25"/>
+			<Keyframe index="32" y="57.25" x="42.25"/>
+			<Keyframe index="33" y="57.25" x="42.25"/>
+			<Keyframe index="34" y="57.25" x="42.25"/>
+			<Keyframe index="35" y="57.25" x="42.25"/>
+			<Keyframe index="36" y="57.25" x="42.25"/>
+			<Keyframe index="37" y="57.25" x="42.25"/>
+			<Keyframe index="38" y="57.25" x="42.25"/>
+			<Keyframe index="39" y="57.25" x="42.25"/>
+			<Keyframe index="40" y="57.25" x="42.25"/>
+			<Keyframe index="41" y="56.35" x="41.55"/>
+			<Keyframe index="42" y="53.65" x="39.6"/>
+			<Keyframe index="43" y="49.45" x="36.5"/>
+			<Keyframe index="44" y="43.85" x="32.35"/>
+			<Keyframe index="45" y="37.25" x="27.5"/>
+			<Keyframe index="46" y="30.05" x="22.2"/>
+			<Keyframe index="47" y="22.7" x="16.75"/>
+			<Keyframe index="48" y="15.6" x="11.55"/>
+			<Keyframe index="49" y="9.35" x="6.9"/>
+			<Keyframe index="50" y="4.4" x="3.25"/>
+			<Keyframe index="51" y="1.15" x="0.85"/>
+			<Keyframe index="52" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="30.75" x="-14.55" scaleY="1" instanceName="hand2" symbolName="parts/Hand">
+					<dimensions>
+						<geom:Rectangle top="-10.6" height="21.2" left="-10.6" width="21.2"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="41.7" x="-24.9"/>
+			<Keyframe index="3" y="66.75" x="-39.8"/>
+			<Keyframe index="4" y="75.1" x="-44.8"/>
+			<Keyframe index="5" y="-24.3" x="-27"/>
+			<Keyframe index="6" y="-134.3" x="128.55"/>
+			<Keyframe index="7" y="-151.75" x="128.55"/>
+			<Keyframe index="8" y="-157.6" x="128.55"/>
+			<Keyframe index="9" y="-148.8" x="128.55"/>
+			<Keyframe index="10" y="-145.9" x="128.55"/>
+			<Keyframe index="11" y="-142.4" x="131.05"/>
+			<Keyframe index="12" y="-139.65" x="133"/>
+			<Keyframe index="13" y="-137.7" x="134.4"/>
+			<Keyframe index="14" y="-136.55" x="135.2"/>
+			<Keyframe index="15" y="-136.15" x="135.5"/>
+			<Keyframe index="16" y="-122.2" x="1.85"/>
+			<Keyframe index="17" y="-16" x="-14.45"/>
+			<Keyframe index="18" y="-5.75" x="-10.9"/>
+			<Keyframe index="19" y="5.55" x="-7"/>
+			<Keyframe scaleX="1.1" index="20" y="33.15" x="-38.3" scaleY="1.06"/>
+			<Keyframe index="21" y="65.3" x="-27.2"/>
+			<Keyframe index="22" y="65.3" x="-27.2"/>
+			<Keyframe index="23" y="65.3" x="-27.2"/>
+			<Keyframe index="24" y="65.3" x="-27.2"/>
+			<Keyframe index="25" y="65.3" x="-27.2"/>
+			<Keyframe index="26" y="65.3" x="-27.2"/>
+			<Keyframe index="27" y="65.3" x="-27.2"/>
+			<Keyframe index="28" y="65.3" x="-27.2"/>
+			<Keyframe index="29" y="65.3" x="-27.2"/>
+			<Keyframe index="30" y="65.3" x="-27.2"/>
+			<Keyframe index="31" y="65.3" x="-27.2"/>
+			<Keyframe index="32" y="65.3" x="-27.2"/>
+			<Keyframe index="33" y="65.3" x="-27.2"/>
+			<Keyframe index="34" y="65.3" x="-27.2"/>
+			<Keyframe index="35" y="65.3" x="-27.2"/>
+			<Keyframe index="36" y="65.3" x="-27.2"/>
+			<Keyframe index="37" y="65.3" x="-27.2"/>
+			<Keyframe index="38" y="65.3" x="-27.2"/>
+			<Keyframe index="39" y="65.3" x="-27.2"/>
+			<Keyframe index="40" y="65.3" x="-27.2"/>
+			<Keyframe index="41" y="64.2" x="-26.75"/>
+			<Keyframe index="42" y="61.2" x="-25.5"/>
+			<Keyframe index="43" y="56.4" x="-23.5" scaleY="1.05"/>
+			<Keyframe scaleX="1" index="44" y="50" x="-20.9"/>
+			<Keyframe index="45" y="42.5" x="-17.7" scaleY="1.04"/>
+			<Keyframe index="46" y="34.3" x="-14.3" scaleY="1.03"/>
+			<Keyframe index="47" y="25.85" x="-10.85" scaleY="1.02"/>
+			<Keyframe index="48" y="17.75" x="-7.4"/>
+			<Keyframe index="49" y="10.7" x="-4.45" scaleY="1"/>
+			<Keyframe index="50" y="4.95" x="-2.1"/>
+			<Keyframe index="51" y="1.3" x="-0.55"/>
+			<Keyframe index="52" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="53">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-31.4" x="-14.6" scaleY="1" instanceName="arm2" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="54.95" x="-5.65"/>
+			<Keyframe index="3" y="87.9" x="-9.05"/>
+			<Keyframe index="4" y="98.9" x="-10.2"/>
+			<Keyframe index="5" y="19.45" x="-15.95"/>
+			<Keyframe index="6" y="-77.7" x="14.95"/>
+			<Keyframe index="7" y="-91.3" x="14.95"/>
+			<Keyframe index="8" y="-104.9" x="14.95"/>
+			<Keyframe index="9" y="-99.05" x="14.95"/>
+			<Keyframe index="10" y="-93.2" x="14.95"/>
+			<Keyframe index="11" y="-96.5" x="16.8"/>
+			<Keyframe index="12" y="-99.85" x="18.65"/>
+			<Keyframe index="13" y="-103.2" x="20.5"/>
+			<Keyframe index="14" y="-106.5" x="22.35"/>
+			<Keyframe index="15" y="-109.8" x="24.2"/>
+			<Keyframe index="16" y="-113.15" x="26.05"/>
+			<Keyframe index="17" y="-75.55" x="21.3"/>
+			<Keyframe index="18" y="-28.5" x="18.1"/>
+			<Keyframe index="19" y="5.45" x="7.55"/>
+			<Keyframe index="20" y="43.4" x="10.25"/>
+			<Keyframe index="21" y="79" x="4.7"/>
+			<Keyframe index="22" y="79" x="4.7"/>
+			<Keyframe index="23" y="79" x="4.7"/>
+			<Keyframe index="24" y="79" x="4.7"/>
+			<Keyframe index="25" y="79" x="4.7"/>
+			<Keyframe index="26" y="79" x="4.7"/>
+			<Keyframe index="27" y="79" x="4.7"/>
+			<Keyframe index="28" y="79" x="4.7"/>
+			<Keyframe index="29" y="79" x="4.7"/>
+			<Keyframe index="30" y="79" x="4.7"/>
+			<Keyframe index="31" y="79" x="4.7"/>
+			<Keyframe index="32" y="79" x="4.7"/>
+			<Keyframe index="33" y="79" x="4.7"/>
+			<Keyframe index="34" y="79" x="4.7"/>
+			<Keyframe index="35" y="79" x="4.7"/>
+			<Keyframe index="36" y="79" x="4.7"/>
+			<Keyframe index="37" y="79" x="4.7"/>
+			<Keyframe index="38" y="79" x="4.7"/>
+			<Keyframe index="39" y="79" x="4.7"/>
+			<Keyframe index="40" y="79" x="4.7"/>
+			<Keyframe index="41" y="77.75" x="4.6"/>
+			<Keyframe index="42" y="74.05" x="4.4"/>
+			<Keyframe index="43" y="68.2" x="4.05"/>
+			<Keyframe index="44" y="60.5" x="3.6"/>
+			<Keyframe index="45" y="51.45" x="3.05"/>
+			<Keyframe index="46" y="41.5" x="2.45"/>
+			<Keyframe index="47" y="31.3" x="1.85"/>
+			<Keyframe index="48" y="21.55" x="1.3"/>
+			<Keyframe index="49" y="12.9" x="0.75"/>
+			<Keyframe index="50" y="6.05" x="0.35"/>
+			<Keyframe index="51" y="1.6" x="0.1"/>
+			<Keyframe index="52" y="0" x="0"/>
+		</Motion>
+	</parts>
+</Animation>

@@ -1,0 +1,29 @@
+<item id="5379">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY LOOK</label>
+			<actions>
+				<action type="applyLook"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Unicorn Headband</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<hair>mem_unicorn_headband</hair>
+		</look>
+	</looks> 
+	
+</item>

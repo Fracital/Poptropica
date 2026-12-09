@@ -1,0 +1,314 @@
+
+<Animation name="hurdleStop" noEnd="true">
+
+	<events>
+
+		<FrameData index="15">
+			<FrameEvent method="stop"/>
+		</FrameData>
+		
+	</events>
+	
+	<parts>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="152.2" frameRate="31" scaleX="1" elementType="movie clip" y="-13.4" x="-50.9" scaleY="1" instanceName="hand1" symbolName="parts/Hand">
+					<dimensions>
+						<geom:Rectangle top="-10.6" height="21.2" left="-10.6" width="21.2"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="-0.25" x="4.3"/>
+			<Keyframe index="2" y="-0.45" x="8.65"/>
+			<Keyframe index="3" y="-0.7" x="12.95"/>
+			<Keyframe index="4" y="-0.95" x="17.25"/>
+			<Keyframe index="5" y="-1.15" x="21.6"/>
+			<Keyframe index="6" y="-1.4" x="25.9"/>
+			<Keyframe index="7" y="-1.65" x="30.2"/>
+			<Keyframe index="8" y="-1.85" x="34.55"/>
+			<Keyframe index="9" y="-2.1" x="38.85"/>
+			<Keyframe rotation="-25.4" index="10" y="3.55" x="45.4"/>
+			<Keyframe rotation="-50.9" index="11" y="9.15" x="51.95"/>
+			<Keyframe rotation="-76" index="12" y="14.75" x="58.65"/>
+			<Keyframe rotation="-101.5" index="13" y="20.35" x="65.25"/>
+			<Keyframe rotation="-126.9" index="14" y="26.05" x="71.8"/>
+			<Keyframe rotation="-152.2" index="15" y="31.6" x="78.35"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-32.7" x="27.9" scaleY="1" instanceName="arm1" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe rotation="0" index="0"/>
+			<Keyframe index="1" y="15.95" x="13.95"/>
+			<Keyframe index="2" y="31.9" x="27.9"/>
+			<Keyframe index="3" y="47.9" x="41.9"/>
+			<Keyframe index="4" y="63.85" x="55.85"/>
+			<Keyframe index="5" y="62.4" x="54.55"/>
+			<Keyframe index="6" y="58.4" x="51.05"/>
+			<Keyframe index="7" y="52.45" x="45.85"/>
+			<Keyframe index="8" y="45.1" x="39.45"/>
+			<Keyframe index="9" y="36.9" x="32.3"/>
+			<Keyframe index="10" y="28.4" x="24.8"/>
+			<Keyframe index="11" y="20" x="17.5"/>
+			<Keyframe index="12" y="12.35" x="10.8"/>
+			<Keyframe index="13" y="6" x="5.25"/>
+			<Keyframe index="14" y="1.65" x="1.45"/>
+			<Keyframe index="15" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-30.3" x="7.05" scaleY="1" instanceName="neck" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="13.25" x="13.8"/>
+			<Keyframe index="2" y="26.5" x="27.6"/>
+			<Keyframe index="3" y="39.75" x="41.45"/>
+			<Keyframe index="4" y="53" x="55.25"/>
+			<Keyframe index="5" y="52" x="54.25"/>
+			<Keyframe index="6" y="48.85" x="51.2"/>
+			<Keyframe index="7" y="43.6" x="46.05"/>
+			<Keyframe index="8" y="36.35" x="39"/>
+			<Keyframe index="9" y="27.55" x="30.4"/>
+			<Keyframe index="10" y="17.85" x="20.9"/>
+			<Keyframe index="11" y="8.2" x="11.45"/>
+			<Keyframe index="12" y="-0.4" x="3.1"/>
+			<Keyframe index="13" y="-7" x="-3.4"/>
+			<Keyframe index="14" y="-11.1" x="-7.4"/>
+			<Keyframe index="15" y="-12.5" x="-8.75"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="-119.9" frameRate="31" scaleX="1" elementType="movie clip" y="39.35" x="65.15" scaleY="1" instanceName="foot1" symbolName="parts/Foot">
+					<dimensions>
+						<geom:Rectangle top="-6.15" height="12.7" left="-37.95" width="41.3"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.48425196850393704" x="0.9188861985472156"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="29.9" index="1" y="16.05" x="0.1"/>
+			<Keyframe rotation="60" index="2" y="32" x="0.2"/>
+			<Keyframe rotation="90.1" index="3" y="47.95" x="0.35"/>
+			<Keyframe rotation="119.9" index="4" y="63.9" x="0.45"/>
+			<Keyframe index="5" y="63.9" x="-0.05"/>
+			<Keyframe index="6" y="63.9" x="-1.35"/>
+			<Keyframe index="7" y="63.9" x="-3.35"/>
+			<Keyframe index="8" y="63.9" x="-5.8"/>
+			<Keyframe index="9" y="63.9" x="-8.5"/>
+			<Keyframe index="10" y="63.9" x="-11.35"/>
+			<Keyframe index="11" y="63.9" x="-14.15"/>
+			<Keyframe index="12" y="63.9" x="-16.7"/>
+			<Keyframe index="13" y="63.9" x="-18.8"/>
+			<Keyframe index="14" y="63.9" x="-20.25"/>
+			<Keyframe index="15" y="63.9" x="-20.8"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="36.2" x="33.95" scaleY="1" instanceName="leg1" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe rotation="0" index="0"/>
+			<Keyframe index="1" y="8.05" x="6.9"/>
+			<Keyframe index="2" y="16.1" x="13.75"/>
+			<Keyframe index="3" y="24.15" x="20.65"/>
+			<Keyframe index="4" y="32.2" x="27.5"/>
+			<Keyframe index="5" y="31.45" x="26.85"/>
+			<Keyframe index="6" y="29.45" x="25.15"/>
+			<Keyframe index="7" y="26.45" x="22.6"/>
+			<Keyframe index="8" y="22.75" x="19.45"/>
+			<Keyframe index="9" y="18.6" x="15.9"/>
+			<Keyframe index="10" y="14.3" x="12.2"/>
+			<Keyframe index="11" y="10.1" x="8.6"/>
+			<Keyframe index="12" y="6.25" x="5.3"/>
+			<Keyframe index="13" y="3.05" x="2.6"/>
+			<Keyframe index="14" y="0.85" x="0.7"/>
+			<Keyframe index="15" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-1.1" x="8.65" scaleY="1" instanceName="body" symbolName="parts/Body">
+					<dimensions>
+						<geom:Rectangle top="-46.2" height="92.6" left="-36.25" width="74.45"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.4989200863930886" x="0.4869039623908663"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="6.3" index="1" y="10" x="11.45"/>
+			<Keyframe rotation="12.5" index="2" y="20.05" x="22.95"/>
+			<Keyframe rotation="18.8" index="3" y="30.05" x="34.35"/>
+			<Keyframe rotation="25.3" index="4" y="40.05" x="45.85"/>
+			<Keyframe rotation="24.6" index="5" y="39.15" x="44.8"/>
+			<Keyframe rotation="23.1" index="6" y="36.6" x="41.9"/>
+			<Keyframe rotation="20.8" index="7" y="32.9" x="37.55"/>
+			<Keyframe rotation="17.8" index="8" y="28.35" x="32.35"/>
+			<Keyframe rotation="14.5" index="9" y="23.15" x="26.5"/>
+			<Keyframe rotation="11.3" index="10" y="17.8" x="20.3"/>
+			<Keyframe rotation="7.8" index="11" y="12.55" x="14.35"/>
+			<Keyframe rotation="4.8" index="12" y="7.8" x="8.8"/>
+			<Keyframe rotation="2.3" index="13" y="3.75" x="4.2"/>
+			<Keyframe rotation="0.5" index="14" y="1.1" x="1.15"/>
+			<Keyframe rotation="0" index="15" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="51.2" frameRate="31" scaleX="1" elementType="movie clip" y="103.25" x="-45.75" scaleY="1" instanceName="foot2" symbolName="parts/Foot">
+					<dimensions>
+						<geom:Rectangle top="-6.15" height="12.7" left="-37.95" width="41.3"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.48425196850393704" x="0.9188861985472156"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-12.8" index="1" y="-0.9" x="1.9"/>
+			<Keyframe rotation="-25.6" index="2" y="-1.75" x="3.7"/>
+			<Keyframe rotation="-38.4" index="3" y="-2.6" x="5.45"/>
+			<Keyframe rotation="-51.2" index="4" y="-3.4" x="7.35"/>
+			<Keyframe index="5" y="-3.4" x="8.1"/>
+			<Keyframe index="6" y="-3.4" x="10.05"/>
+			<Keyframe index="7" y="-3.4" x="13"/>
+			<Keyframe index="8" y="-3.4" x="16.65"/>
+			<Keyframe index="9" y="-3.4" x="20.75"/>
+			<Keyframe index="10" y="-3.4" x="25"/>
+			<Keyframe index="11" y="-3.4" x="29.15"/>
+			<Keyframe index="12" y="-3.4" x="32.95"/>
+			<Keyframe index="13" y="-3.4" x="36.1"/>
+			<Keyframe index="14" y="-3.4" x="38.3"/>
+			<Keyframe index="15" y="-3.4" x="39.1"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="31.25" x="-15.45" scaleY="1" instanceName="leg2" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe rotation="0" index="0"/>
+			<Keyframe index="1" y="6.65" x="8.6"/>
+			<Keyframe index="2" y="13.3" x="17.2"/>
+			<Keyframe index="3" y="19.95" x="25.8"/>
+			<Keyframe index="4" y="26.6" x="34.4"/>
+			<Keyframe index="5" y="26" x="33.6"/>
+			<Keyframe index="6" y="24.3" x="31.45"/>
+			<Keyframe index="7" y="21.85" x="28.25"/>
+			<Keyframe index="8" y="18.8" x="24.3"/>
+			<Keyframe index="9" y="15.4" x="19.9"/>
+			<Keyframe index="10" y="11.8" x="15.3"/>
+			<Keyframe index="11" y="8.35" x="10.8"/>
+			<Keyframe index="12" y="5.15" x="6.65"/>
+			<Keyframe index="13" y="2.5" x="3.25"/>
+			<Keyframe index="14" y="0.7" x="0.9"/>
+			<Keyframe index="15" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="-20.5" frameRate="31" scaleX="1" elementType="movie clip" y="-23" x="53.1" scaleY="1" instanceName="hand2" symbolName="parts/Hand">
+					<dimensions>
+						<geom:Rectangle top="-10.6" height="21.2" left="-10.6" width="21.2"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="4.2" index="1" y="0.7" x="-9.5"/>
+			<Keyframe rotation="8.2" index="2" y="1.3" x="-19.1"/>
+			<Keyframe rotation="12.4" index="3" y="1.95" x="-28.6"/>
+			<Keyframe rotation="16.5" index="4" y="2.6" x="-38.1"/>
+			<Keyframe rotation="20.5" index="5" y="3.15" x="-47.7"/>
+			<Keyframe index="6" y="7.25" x="-49.7"/>
+			<Keyframe index="7" y="11.4" x="-51.7"/>
+			<Keyframe index="8" y="15.5" x="-53.7"/>
+			<Keyframe index="9" y="19.6" x="-55.7"/>
+			<Keyframe index="10" y="23.75" x="-57.65"/>
+			<Keyframe index="11" y="27.85" x="-59.65"/>
+			<Keyframe index="12" y="31.95" x="-61.65"/>
+			<Keyframe index="13" y="36.05" x="-63.65"/>
+			<Keyframe index="14" y="40.2" x="-65.65"/>
+			<Keyframe index="15" y="44.3" x="-67.65"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="16">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-31.4" x="-14.6" scaleY="1" instanceName="arm2" symbolName="parts/Joint">
+					<dimensions>
+						<geom:Rectangle top="-5" height="10" left="-5" width="10"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe rotation="0" index="0"/>
+			<Keyframe index="1" y="11" x="12.55"/>
+			<Keyframe index="2" y="21.95" x="25.1"/>
+			<Keyframe index="3" y="32.95" x="37.65"/>
+			<Keyframe index="4" y="43.9" x="50.2"/>
+			<Keyframe index="5" y="42.9" x="49.05"/>
+			<Keyframe index="6" y="40.15" x="45.9"/>
+			<Keyframe index="7" y="36.05" x="41.25"/>
+			<Keyframe index="8" y="31" x="35.45"/>
+			<Keyframe index="9" y="25.4" x="29.05"/>
+			<Keyframe index="10" y="19.5" x="22.3"/>
+			<Keyframe index="11" y="13.75" x="15.75"/>
+			<Keyframe index="12" y="8.5" x="9.7"/>
+			<Keyframe index="13" y="4.15" x="4.75"/>
+			<Keyframe index="14" y="1.15" x="1.3"/>
+			<Keyframe index="15" y="0" x="0"/>
+		</Motion>
+	</parts>
+</Animation>

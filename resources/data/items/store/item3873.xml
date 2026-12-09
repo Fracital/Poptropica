@@ -1,0 +1,35 @@
+<item id="3873">
+		<type>store</type>
+		<subType>general</subType>
+
+		<buttons>
+			<btn>
+					<label>COSTUMIZE</label>
+					<actions>
+					<action type="costumize"/>
+				</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Frosty Babe</value>
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+		
+		<looks>
+			<look>
+				<mouth>sponsorlm_stella</mouth>
+				<facial>store_frosty_babe</facial>
+				<hair>store_frosty_babe</hair>
+				<pants>store_frosty_babe</pants>
+				<shirt>store_frosty_babe</shirt>
+			</look>
+		</looks> 
+	
+	
+	
+</item>

@@ -1,0 +1,61 @@
+<item id="3794">
+		<type>store</type>
+		<subType>general</subType>
+	
+	<radiobuttons>
+		<btn>
+			<color>0x932222</color>
+		</btn>
+		<btn>
+			<color>0x7e7e7e</color>
+		</btn>
+		<btn>
+			<color>0x2a6372</color>
+		</btn>
+	</radiobuttons>
+	
+	
+	<buttons>
+		<btn>
+			<index>0</index>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+
+	<textfields>
+		<text id="storeTitle">
+			<value>Volleyball Allstar</value>
+		</text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack"/>
+	</assets>
+
+	<looks>
+		<look>
+			<mouth>pfool</mouth>
+			<facial>empty</facial>
+			<hair>store_volleyball_outfit</hair>
+			<pants>store_volleyball_outfit_1</pants>
+			<shirt>store_volleyball_outfit_1</shirt>
+		</look>
+		<look>
+			<mouth>pfool</mouth>
+			<facial>empty</facial>
+			<hair>store_volleyball_outfit</hair>
+			<pants>store_volleyball_outfit_2</pants>
+			<shirt>store_volleyball_outfit_2</shirt>
+		</look>
+		<look>
+			<mouth>pfool</mouth>
+			<facial>empty</facial>
+			<hair>store_volleyball_outfit</hair>
+			<pants>store_volleyball_outfit_3</pants>
+			<shirt>store_volleyball_outfit_3</shirt>
+		</look>
+	</looks> 
+</item>

@@ -1,0 +1,32 @@
+<item id="5353">
+		<type>store</type>
+		<subType>general</subType>
+
+		<buttons>
+			<btn>
+					<label>COSTUMIZE</label>
+					<actions>
+					<action type="applyLook"/>
+				</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Tiger Tail</value>
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+		
+		<looks>
+			<look>
+			<pack>mem_tiger_tail</pack>
+			
+		</look>
+	</looks> 
+	
+	
+	
+</item>

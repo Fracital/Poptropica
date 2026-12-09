@@ -1,0 +1,32 @@
+<item id="3871">
+		<type>store</type>
+		<subType>general</subType>
+
+		<buttons>
+			<btn>
+					<label>COSTUMIZE</label>
+					<actions>
+					<action type="costumize"/>
+				</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Super Softie</value>
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+		
+		<looks>
+			<look>
+				<hair>store_super_softie</hair>
+				<overshirt>store_super_softie</overshirt>
+			</look>
+		</looks> 
+	
+	
+	
+</item>

@@ -1,0 +1,29 @@
+<item id="3094">
+		<type>store</type>
+		<subType>general</subType>
+		<buttons>
+			<btn>
+				<label>SELECT CHARACTER</label>
+				<actions>
+				<action type="applyLook" />
+			</actions>
+			</btn>
+		</buttons>
+		<textfields>
+			<text id="storeTitle">
+					<value>Love Potion</value>
+	 	 	</text>
+		<text id="storeInstructions">
+			<value>Share the love with this love potion.</value>
+		</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" /><asset id="cardContent"/>
+		</assets>
+		
+ 	<looks>
+		<look>
+			<item>store_lovepotion</item>
+		</look>
+	</looks>
+</item>

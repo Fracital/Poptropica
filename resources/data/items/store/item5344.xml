@@ -1,0 +1,36 @@
+<item id="5344"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+	<buttons>
+			<btn>
+				<index>0</index>
+				<label>USE</label>
+				<actions>
+				<action type="costumize"/>
+			</actions>
+			</btn>
+		</buttons>
+	
+  	<textfields>
+		<text id="storeTitle">
+			<value>Cabin Cozy PJ</value>
+		</text>
+		
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+
+	<looks>
+		<look>
+			<hair>mem_cozy_cabin_pjs</hair>
+			<pants>mem_cozy_cabin_pjs</pants>
+			<shirt>mem_cozy_cabin_pjs</shirt>
+
+		</look>
+	</looks>
+
+</item>

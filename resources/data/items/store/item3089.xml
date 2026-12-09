@@ -1,0 +1,30 @@
+<item id="3089">
+		<type>store</type>
+		<subType>general</subType>
+		<buttons>
+			<btn>
+			<label>USE</label>
+				<actions>
+				<action type="applyLook" />
+			</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Meteor Shower</value>
+	 	 	</text>
+	 	 	<text id="storeInstructions">
+					<value>Watch your head!</value>
+				
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+			<asset id="cardContent"/>
+		</assets>
+		<looks>
+			<look>
+				<item>store_meteor</item>
+			</look>
+		</looks>
+</item>

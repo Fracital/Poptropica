@@ -1,0 +1,29 @@
+<item id="5409">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY LOOK</label>
+			<actions>
+				<action type="applyLook"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Moon Elf Helmet</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<facial>mem_moon_elf</facial>
+		</look>
+	</looks> 
+	
+</item>

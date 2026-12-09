@@ -1,0 +1,60 @@
+<part>
+	<id>goofball_fieryfred</id>
+	<type>item</type>
+	<costumizable>false</costumizable>
+
+	<components>
+		<component class="game.components.entity.character.part.item.ItemMotion"></component>
+	</components>
+	<specialAbility>
+		<triggerable>true</triggerable>
+		<useButton>true</useButton>
+		<actions>
+		<actionChain id="before_actions">
+		
+			<action class="AnimationAction" noWait="true">
+					<parameters>
+						<param id="char" type="entity">player</param> 
+						<param id="animationClass" type="class">game.data.animation.entity.character.Drink</param>
+					</parameters>
+				</action>
+				<action class="AudioAction" startDelay=".2">
+					<parameters>
+						<param id="target" type="entity">player</param> 
+						<param id="soundUrl" type="string">effects/soft_bite_01.mp3</param> 
+					</parameters>
+				</action>
+				<action class="SetSkinAction" startDelay="1">
+					<parameters>
+						<param type="entity">player</param>
+						<param type="string">facial</param>
+						<param type="string">goofball_fiery_fred</param>
+					</parameters>
+				</action>
+				<action class="SetSkinAction" noWait="true">
+					<parameters>
+						<param type="entity">player</param>
+						<param type="string">item</param>
+						<param type="string">blank</param>
+					</parameters>
+				</action>
+			</actionChain>
+		<!--
+			<actionChain id="before_actions">
+				<action class="AnimationAction" noWait="true">
+					<parameters>
+						<param id="char" type="entity">player</param>
+						<param id="animationClass" type="class">game.data.animation.entity.character.Angry</param>
+					</parameters>
+				</action>
+				<action class="AudioAction" startDelay=".2">
+					<parameters>
+						<param id="target" type="entity">player</param> 
+						<param id="soundUrl" type="string">effects/fire_burst_01.mp3</param> 
+					</parameters>
+				</action>
+			</actionChain>
+			-->
+		</actions>
+	</specialAbility>
+</part>

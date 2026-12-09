@@ -1,0 +1,33 @@
+<item id="3853"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Frosty Flannel</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<mouth>15</mouth>
+			<hair>store_frosty_flannel</hair>
+			<pants>store_frosty_flannel</pants>
+			<shirt>store_frosty_flannel</shirt>
+		</look>
+	</looks>
+
+</item>

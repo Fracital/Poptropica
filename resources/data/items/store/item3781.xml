@@ -1,0 +1,35 @@
+<item id="3781">
+		<type>store</type>
+		<subType>general</subType>
+	
+	<buttons>
+		<btn>
+			<index>0</index>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+
+	<textfields>
+		<text id="storeTitle">
+			<value>Pastel Hoodie</value>
+		</text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack"/>
+		<asset id="cardContent" />
+	</assets>
+
+	<looks>
+		<look>
+			<mouth>pangelf</mouth>
+			<hair>store_pastel_hoodie</hair>
+			<pants>store_pastel_hoodie</pants>
+			<shirt>char25</shirt>
+			<overshirt>store_pastel_hoodie</overshirt>
+		</look>
+	</looks> 
+</item>

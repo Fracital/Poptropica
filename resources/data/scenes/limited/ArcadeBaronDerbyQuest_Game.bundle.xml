@@ -1,0 +1,237 @@
+<merged>
+
+<file path="/game.xml"><game>
+	<className>game.scene.template.ads.TopDownBitmapGame</className>
+	<returnX>2640</returnX>
+	<returnY>803</returnY>
+	<speed>800</speed>
+	<targetDistance>50000</targetDistance>
+	<maxHits>9</maxHits>
+	<tileHeight>700</tileHeight>
+	<animFrameRate>8</animFrameRate>
+	<boostFrameRate>32</boostFrameRate>
+	<sideSpeed>400</sideSpeed>
+	<hitRotation>20</hitRotation>
+	<hitRotationTime>1.0</hitRotationTime>
+	<rewardEvent>baron_event_complete</rewardEvent> <!-- was baron_derby_event_complete -->
+	<leftEdgeBounds>200</leftEdgeBounds>
+	<rightEdgeBounds>600</rightEdgeBounds> <!-- added to left edge bounds -->
+	<pointsForCrashing>true</pointsForCrashing>
+</game></file>
+
+<file path="/hits.xml"><hits>
+	<hit id="baseGround" platform="true">
+		<component type="platform"/>
+	</hit>
+	<hit color="0x333333" id="platform" platform="true">
+		<component type="platform"/>
+	</hit>
+	<hit color="0x666666" id="wall">
+		<component type="wall"/>
+	</hit>
+	<hit color="0x777777" id="bounce">
+		<component type="bounce"/>
+	</hit>
+</hits></file>
+
+<file path="/obstacles.xml"><obstacles>
+	<!-- list obstacles types here: moving, static, boost, slick, or placement -->
+	<!-- each must have baseName and type -->
+	<!-- obstacles are grouped with attributes for all enclosed items -->	
+	<!-- attributes for individual items will override group attributes -->	
+	<!-- all item names must end with integer and match instance names in the FLA file -->
+	<obstacle slickTime="1.5" type="slick" baseName="mud">
+		<item name="mud1"/>
+	</obstacle>
+	<obstacle type="boost" baseName="power" boostSpeed="500" boostTime="2.0">
+		<item name="power1" points="150"/>
+	</obstacle>
+	<obstacle hitTime="0.2" type="crashing" baseName="car" speed="400">
+		<item name="car1" speed="420" points="100"/>
+		<item name="car2" speed="390" points="100"/>
+		<item name="car3" points="100"/>
+		<item name="car4" speed="410" points="100"/>
+		<item name="car5" points="100"/>
+		<item name="car6" speed="420" points="100"/>
+		<item name="car7" speed="390" points="100"/>
+		<item name="car8" points="100"/>
+		<item name="car9" speed="410" points="100"/>
+	</obstacle>
+	<obstacle hitTime="2" type="static" baseName="tire" hitSpeed="-300">
+		<item name="tire1"/>
+		<item name="tire2"/>
+	</obstacle>
+	<obstacle hitTime="2" type="static" baseName="fire" x="60" spacingY="2000" hitSpeed="-300">
+		<item name="fire1"/>
+	</obstacle>
+	<obstacle type="placement" baseName="finish">
+		<item name="finish1"/>
+	</obstacle>
+
+	<!-- list obstacles positions here in any order -->
+	<!-- each must have name, x, and y -->
+	<!-- names without numbers will sequentially pull from matching names above -->
+	<position name="finish1" y="49000" x="500"/>
+	<position name="car" y="48200" x="780"/>
+	<position name="car" y="48000" x="650"/>
+	<position name="tire" y="47500" x="220"/>
+	<position name="car" y="47100" x="350"/>
+	<position name="car" y="47000" x="650"/>
+	<position name="tire" y="47000" x="780"/>
+	<position name="car" y="46000" x="780"/>
+	<position name="car" y="46100" x="220"/>
+	<position name="tire" y="45500" x="350"/>
+	<position name="car" y="44500" x="650"/>
+	<position name="tire" y="44000" x="500"/>
+	<position name="car" y="43000" x="780"/>
+	<position name="car" y="43100" x="220"/>
+	<position name="tire" y="42500" x="650"/>
+	<position name="car" y="42000" x="500"/>
+	<position name="car" y="41000" x="650"/>
+	<position name="car" y="40100" x="220"/>
+	<position name="car" y="40000" x="780"/>
+	<position name="car" y="39100" x="350"/>
+	<position name="tire" y="38500" x="650"/>
+	<position name="power1" y="38200" x="500"/>
+	<position name="car" y="38100" x="780"/>
+	<position name="car" y="38000" x="220"/>
+	<position name="car" y="37500" x="650"/>
+	<position name="tire" y="36500" x="220"/>
+	<position name="car" y="36000" x="500"/>
+	<position name="tire" y="36000" x="780"/>
+	<position name="car" y="34800" x="780"/>
+	<position name="car" y="34700" x="220"/>
+	<position name="car" y="34600" x="350"/>
+	<position name="tire" y="34500" x="650"/>
+	<position name="mud1" y="34100" x="780"/>
+	<position name="car" y="34000" x="500"/>
+	<position name="tire" y="33500" x="350"/>
+	<position name="car" y="33000" x="220"/>
+	<position name="car" y="33100" x="780"/>
+	<position name="car" y="32500" x="650"/>
+	<position name="tire" y="32100" x="500"/>
+	<position name="car" y="32000" x="350"/>
+	<position name="car" y="30000" x="220"/>
+	<position name="car" y="30100" x="780"/>
+	<position name="tire" y="29500" x="500"/>
+	<position name="car" y="29000" x="650"/>
+	<position name="car" y="29000" x="350"/>
+	<position name="tire" y="28500" x="780"/>
+	<position name="car" y="28000" x="500"/>
+	<position name="power1" y="28000" x="220"/>
+	<position name="car" y="27000" x="650"/>
+	<position name="car" y="26500" x="350"/>
+	<position name="tire" y="26500" x="500"/>
+	<position name="car" y="26000" x="650"/>
+	<position name="car" y="25000" x="500"/>
+	<position name="tire" y="24500" x="350"/>
+	<position name="car" y="24100" x="780"/>
+	<position name="mud1" y="24200" x="500"/>
+	<position name="car" y="23000" x="650"/>
+	<position name="car" y="23100" x="350"/>
+	<position name="tire" y="22500" x="780"/>
+	<position name="car" y="22000" x="500"/>
+	<position name="tire" y="21500" x="650"/>
+	<position name="car" y="21100" x="220"/>
+	<position name="car" y="20000" x="650"/>
+	<position name="tire" y="19500" x="220"/>
+	<position name="car" y="19000" x="350"/>
+	<position name="tire" y="18500" x="780"/>
+	<position name="car" y="18000" x="500"/>
+	<position name="tire" y="17500" x="350"/>
+	<position name="car" y="17000" x="780"/>
+	<position name="car" y="17100" x="220"/>
+	<position name="power1" y="17000" x="650"/>
+	<position name="car" y="16100" x="350"/>
+	<position name="tire" y="15500" x="220"/>
+	<position name="car" y="15000" x="500"/>
+	<position name="car" y="14100" x="780"/>
+	<position name="mud1" y="14100" x="500"/>
+	<position name="car" y="14000" x="220"/>
+	<position name="tire" y="13500" x="350"/>
+	<position name="car" y="12000" x="350"/>
+	<position name="tire" y="11500" x="650"/>
+	<position name="car" y="11000" x="780"/>
+	<position name="car" y="10100" x="220"/>
+	<position name="power1" y="9900" x="500"/>
+	<position name="tire" y="9500" x="220"/>
+	<position name="car" y="9000" x="350"/>
+	<position name="tire" y="8500" x="650"/>
+	<position name="car" y="8000" x="500"/>
+	<position name="tire" y="7500" x="350"/>
+	<position name="car" y="7000" x="780"/>
+	<position name="car" y="6100" x="650"/>
+	<position name="tire" y="6000" x="220"/>
+	<position name="car" y="5500" x="350"/>
+	<position name="mud1" y="5000" x="650"/>
+	<position name="car" y="4750" x="220"/>
+	<position name="tire" y="4500" x="500"/>
+	<position name="car" y="4500" x="780"/>
+	<position name="car" y="3500" x="650"/>
+	<position name="tire" y="3100" x="780"/>
+	<position name="car" y="3000" x="350"/>
+	<position name="car" y="2000" x="500"/>
+	<position name="tire" y="1500" x="350"/>
+	<position name="car" y="1000" x="220"/>
+	<position name="car" y="780" x="780"/>
+</obstacles></file>
+
+<file path="/sounds.xml"><sounds>
+	<sound type="music">
+		<!--<asset fade="true" exclusiveType="true" baseVolume="0.7" loop="true">prepare_for_liftoff.mp3</asset>-->
+		<asset fade="true" exclusiveType="true" baseVolume="0.7" loop="true">carnival_dusk.mp3</asset>
+	</sound>
+	<sound type="ambient">
+		<!--<asset fade="true" exclusiveType="true" baseVolume=".6" loop="true">Plane_L_loop_01_loop.mp3</asset>-->
+		<asset fade="true" exclusiveType="true" baseVolume=".6" loop="true">Plane_H_loop_01_loop</asset>
+	</sound>
+	<sound action="impact" type="effects">
+		<asset baseVolume="2" id="mud1Hit">puddle_slip_01.mp3</asset>
+		<asset baseVolume="4" id="power1Hit">short_engine_burst_01.mp3</asset>
+		<asset baseVolume="1" id="car1Hit">metal_crash_impact_02.mp3</asset>
+		<asset baseVolume="1" id="car2Hit">metal_crash_impact_02.mp3</asset>
+		<asset baseVolume="1" id="car3Hit">metal_crash_impact_02.mp3</asset>
+		<asset baseVolume="1" id="car4Hit">metal_crash_impact_02.mp3</asset>
+		<asset baseVolume="1" id="car5Hit">metal_crash_impact_02.mp3</asset>
+		<asset baseVolume="1" id="car6Hit">metal_crash_impact_02.mp3</asset>
+		<asset baseVolume="1" id="car7Hit">metal_crash_impact_02.mp3</asset>
+		<asset baseVolume="1" id="car8Hit">metal_crash_impact_02.mp3</asset>
+		<asset baseVolume="1" id="car9Hit">metal_crash_impact_02.mp3</asset>
+		<asset baseVolume="4" id="tire1Hit">explosion_04.mp3</asset>
+		<asset baseVolume="4" id="tire2Hit">explosion_04.mp3</asset>
+		<asset baseVolume="4" id="tire3Hit">explosion_04.mp3</asset>
+		<asset baseVolume="4" id="tire4Hit">explosion_04.mp3</asset>
+		<asset baseVolume="4" id="fire1Hit">explosion_04.mp3</asset>
+	</sound>
+
+</sounds></file>
+
+<file path="/scene.xml"><scene>
+	<sceneType>adinterior</sceneType>
+	<cameraLimits>
+		<left>0</left>
+		<top>0</top>
+		<right>960</right>
+		<bottom>540</bottom>
+	</cameraLimits>
+	<bounds>
+		<left>0</left>
+		<top>0</top>
+		<right>960</right>
+		<bottom>460</bottom> <!-- position of player at bottom -->
+	</bounds>
+	<data>hits.xml,game.xml,sounds.xml,obstacles.xml</data>
+	<assets>bundle.zip</assets>
+	<layers>
+		<layer hit="true">
+			<asset>interactive.zip</asset>
+		</layer>
+		<layer hit="true">
+			<asset>hud.zip</asset>
+			<rate>0</rate>
+		</layer>
+	</layers>
+	<saveLocation>false</saveLocation>
+</scene></file>
+
+</merged>

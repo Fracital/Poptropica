@@ -1,0 +1,7 @@
+<part ignoreTimelines="true" >
+  <id>eyes</id>
+  <type>eyes</type>
+  <components>
+	<component class="game.components.entity.character.part.eye.Eyes"></component>
+  </components>
+</part>

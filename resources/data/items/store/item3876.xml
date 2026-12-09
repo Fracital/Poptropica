@@ -1,0 +1,38 @@
+<item id="3876">
+		<type>store</type>
+		<subType>general</subType>
+
+		<buttons>
+			<btn>
+					<label>COSTUMIZE</label>
+					<actions>
+					<action type="costumize"/>
+				</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Rainbow Pup</value>
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+		
+		<looks>
+			<look>
+				<marks>fan_rainbow_pup</marks>
+				<mouth>fan_rainbow_pup</mouth>
+				<facial>fan_rainbow_pup</facial>
+				<hair>fan_rainbow_pup</hair>
+				<pants>fan_rainbow_pup</pants>
+				<shirt>fan_rainbow_pup</shirt>
+				<overshirt>fan_rainbow_pup</overshirt>
+				<pack>fan_rainbow_pup</pack>
+			</look>
+		</looks> 
+	
+	
+	
+</item>

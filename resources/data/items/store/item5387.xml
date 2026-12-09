@@ -1,0 +1,32 @@
+<item id="5387">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY LOOK</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Just Chillin'</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<hair>mem_icey</hair>
+			<item>mem_icey</item>
+			<shirt>mem_icey</shirt>
+			<pants>mem_icey</pants>
+		</look>
+	</looks> 
+	
+</item>

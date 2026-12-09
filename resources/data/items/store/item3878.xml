@@ -1,0 +1,33 @@
+<item id="3878">
+		<type>store</type>
+		<subType>general</subType>
+
+		<buttons>
+			<btn>
+					<label>COSTUMIZE</label>
+					<actions>
+					<action type="costumize"/>
+				</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Trash Collector</value>
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+		
+		<looks>
+			<look>
+			<marks>store_trash_collector</marks>
+			<pants>store_trash_collector</pants>
+			
+		</look>
+	</looks> 
+	
+	
+	
+</item>

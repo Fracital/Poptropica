@@ -1,0 +1,44 @@
+<item id="3805">
+		<type>store</type>
+		<subType>general</subType>
+
+			<contentClass> <!-- This displays avatar  -->
+		<className>game.ui.card.CharacterContentView</className>
+	</contentClass>
+
+	
+	<buttons>
+			<btn>
+			<index>0</index>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+		</buttons>
+
+		<textfields>
+		<text id="storeTitle">
+			<value>Cosmic Noble</value>
+			 </text>
+	</textfields>
+	<text id="storeInstructions">
+			<web>Tap space bar to activate&#10;this outfit's special action!</web>
+			<mobile>Tap ACTION to activate&#10;this outfit's special action!</mobile>
+		</text>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent"/>
+	</assets>
+
+	<looks>
+		<look>
+<mouth>scuba</mouth>
+<hair>store_cosmic_noble</hair>
+<pants>store_cosmic_noble</pants>
+<shirt>store_cosmic_noble</shirt>
+<pack>store_cosmic_noble</pack>
+		</look>
+	</looks> 
+</item>

@@ -1,0 +1,33 @@
+<item id="3862"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Reindeer Ready</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<mouth>limited_hashimoto</mouth>
+			<hair>store_feeling_jolly</hair>
+			<pants>redknight</pants>
+			<overshirt>store_feeling_jolly</overshirt>
+		</look>
+	</looks>
+
+</item>

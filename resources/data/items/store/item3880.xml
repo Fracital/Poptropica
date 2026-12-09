@@ -1,0 +1,35 @@
+<item id="3880">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+	
+	<textfields>
+		<text id="storeTitle">
+			<value>Cool Blade</value>
+		</text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<facial>store_fashion_ninja</facial>
+			<marks>store_fashion_ninja</marks>	
+			<pants>sears4</pants>
+			<hair>store_fashion_ninja</hair>
+			<overshirt>store_fashion_ninja</overshirt>
+			<item>store_fashion_ninja</item>
+		</look>
+	</looks> 
+</item>

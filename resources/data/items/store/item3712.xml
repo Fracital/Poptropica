@@ -1,0 +1,35 @@
+<item id="3712">
+	<type>store</type>
+	<subType>general</subType>
+	
+	<buttons>
+		<btn>
+			<index>0</index>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+
+	<textfields>
+		<text id="storeTitle">
+			<value>Boss Babe</value>
+		</text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+
+	<looks>
+		<look>
+			<mouth>p_seacaptain_girl</mouth>
+			<hair>july_g1</hair>
+			<pants>jefferson</pants>
+			<overshirt>leather_jacket3</overshirt>
+			<shirt>1</shirt>
+		</look>
+	</looks> 
+</item>

@@ -1,0 +1,397 @@
+
+<Animation name="hurt" isLooping="false">
+
+	<parts>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="-2.3" frameRate="31" scaleX="1" elementType="movie clip" y="-62.2" x="77.25" scaleY="1" instanceName="Head" symbolName="Head">
+					<dimensions>
+						<geom:Rectangle top="-15.85" height="94.85" left="-9.75" width="82.9"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5788086452293094" x="0.17249698431845598"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-11.5" index="1" y="-28.5" x="-34.35"/>
+			<Keyframe rotation="-23.2" index="2" y="-57" x="-68.75"/>
+			<Keyframe rotation="-18" index="3" y="-41.7" x="-50.15"/>
+			<Keyframe rotation="-13" index="4" y="-26.3" x="-31.55"/>
+			<Keyframe rotation="-8" index="5" y="-10.85" x="-12.95"/>
+			<Keyframe rotation="-3.1" index="6" y="4.55" x="5.65"/>
+			<Keyframe rotation="-1.5" index="7" y="2.3" x="2.8"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="-1.7" frameRate="31" scaleX="1" elementType="movie clip" y="-7.95" x="-1.4" scaleY="1" instanceName="Saddle" symbolName="Saddle">
+					<dimensions>
+						<geom:Rectangle top="-14" height="98.25" left="-13.75" width="96"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5699745547073791" x="0.5072916666666667"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-21.1" index="1" y="-18.95" x="-6"/>
+			<Keyframe rotation="-42.3" index="2" y="-37.85" x="-12"/>
+			<Keyframe rotation="-26.1" index="3" y="-32.05" x="-8.9"/>
+			<Keyframe rotation="-9.9" index="4" y="-26.05" x="-5.8"/>
+			<Keyframe rotation="6.2" index="5" y="-20.15" x="-2.7"/>
+			<Keyframe rotation="22.4" index="6" y="-14.25" x="0.4"/>
+			<Keyframe rotation="11.2" index="7" y="-7.15" x="0.15"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-12.9" x="37.45" scaleY="1" instanceName="Neck" symbolName="Neck">
+					<dimensions>
+						<geom:Rectangle top="-27.9" height="112.3" left="0.05" width="98.9"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.8593054318788959" x="0.12537917087967643"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-23.3" index="1" y="-19.75" x="-11.3"/>
+			<Keyframe rotation="-46.7" index="2" y="-39.5" x="-22.6"/>
+			<Keyframe rotation="-32.6" index="3" y="-31.45" x="-18.5"/>
+			<Keyframe rotation="-18.3" index="4" y="-23.35" x="-14.4"/>
+			<Keyframe rotation="-4.3" index="5" y="-15.3" x="-10.25"/>
+			<Keyframe rotation="9.8" index="6" y="-7.25" x="-6.2"/>
+			<Keyframe rotation="4.8" index="7" y="-3.6" x="-3.05"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="-46.9" frameRate="31" scaleX="1" elementType="movie clip" y="113.8" x="42.8" scaleY="1" instanceName="Front_RHoof" symbolName="Front_RHoof">
+					<dimensions>
+						<geom:Rectangle top="0" height="34.55" left="0" width="20.5"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5021707670043416" x="0.5"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="18.8" index="1" y="-59.2" x="28.15"/>
+			<Keyframe rotation="37.3" index="2" y="-118.4" x="56.35" scaleY="0.98"/>
+			<Keyframe rotation="37.1" index="3" y="-89.95" x="39.4" scaleY="1"/>
+			<Keyframe rotation="36.8" index="4" y="-61.55" x="22.45"/>
+			<Keyframe rotation="36.4" index="5" y="-33" x="5.5"/>
+			<Keyframe rotation="36.1" index="6" y="-4.55" x="-11.5"/>
+			<Keyframe rotation="18.1" index="7" y="-2.25" x="-5.8"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="50.7" frameRate="31" scaleX="1" elementType="movie clip" y="16.45" x="36.45" scaleY="1" instanceName="Front_RThigh" symbolName="Front_RThigh">
+					<dimensions>
+						<geom:Rectangle top="-0.1" height="46.65" left="0.05" width="53.1"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.2497320471596999" x="0.22504708097928436"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-46.2" index="1" y="-25.3" x="-2.35" scaleY="0.98"/>
+			<Keyframe rotation="-92" index="2" y="-50.7" x="-4.7" scaleY="0.97"/>
+			<Keyframe rotation="-71.2" index="3" y="-38" x="-3.45"/>
+			<Keyframe rotation="-50.7" index="4" y="-25.35" x="-2.3" scaleY="0.98"/>
+			<Keyframe rotation="-29.9" index="5" y="-12.6" x="-1.15" scaleY="1"/>
+			<Keyframe rotation="-9.1" index="6" y="0" x="0.05"/>
+			<Keyframe rotation="-4.6" index="7" y="0" x="0.1"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="60.95" x="35.9" scaleY="1" instanceName="Front_RCalf" symbolName="Front_RCalf">
+					<dimensions>
+						<geom:Rectangle top="0.05" height="53.05" left="0" width="20"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.14985862393967955" x="0.525"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-20.8" index="1" y="-48.15" x="19.8"/>
+			<Keyframe rotation="-41.7" index="2" y="-96.35" x="39.6" scaleY="0.98"/>
+			<Keyframe rotation="-28.1" index="3" y="-72.5" x="30.95" scaleY="1"/>
+			<Keyframe rotation="-14.5" index="4" y="-48.7" x="22.3"/>
+			<Keyframe rotation="-1" index="5" y="-24.85" x="13.7"/>
+			<Keyframe rotation="12.5" index="6" y="-1" x="5"/>
+			<Keyframe rotation="6.3" index="7" y="-0.45" x="2.5"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="3.7" frameRate="31" scaleX="1" elementType="movie clip" y="98.65" x="-66.2" scaleY="1" instanceName="Back_RHoof" symbolName="Back_RHoof">
+					<dimensions>
+						<geom:Rectangle top="0.05" height="25.3" left="0" width="28.15"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.13636363636363635" x="0.15630550621669628"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-1.9" index="1" y="0.45" x="-5.75"/>
+			<Keyframe rotation="-3.8" index="2" y="0.75" x="-11.55"/>
+			<Keyframe rotation="8.3" index="3" y="-17.9" x="-17.55"/>
+			<Keyframe rotation="20.6" index="4" y="-36.5" x="-23.45"/>
+			<Keyframe rotation="32.7" index="5" y="-55.1" x="-29.5" scaleY="0.98"/>
+			<Keyframe rotation="44.9" index="6" y="-73.75" x="-35.5"/>
+			<Keyframe rotation="22.4" index="7" y="-36.9" x="-17.75" scaleY="1"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="1.4" frameRate="31" scaleX="1" elementType="movie clip" y="16.5" x="-70.5" scaleY="1" instanceName="Back_RThigh" symbolName="Back_RThigh">
+					<dimensions>
+						<geom:Rectangle top="1.75" height="58.2" left="0.25" width="34.3"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.2027491408934708" x="0.48542274052478135"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="5.4" index="1" y="0.8" x="0.1"/>
+			<Keyframe rotation="11.1" index="2" y="1.45" x="0.05"/>
+			<Keyframe rotation="28.2" index="3" y="-8.75" x="-2.95"/>
+			<Keyframe rotation="45.2" index="4" y="-19" x="-6"/>
+			<Keyframe rotation="62.5" index="5" y="-29.15" x="-9"/>
+			<Keyframe rotation="79.5" index="6" y="-39.5" x="-11.95"/>
+			<Keyframe rotation="39.7" index="7" y="-19.75" x="-5.9"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="9" frameRate="31" scaleX="1" elementType="movie clip" y="54.1" x="-71.6" scaleY="1" instanceName="Back_RCalf" symbolName="Back_RCalf">
+					<dimensions>
+						<geom:Rectangle top="0" height="54.9" left="0.05" width="25.75"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.12568306010928962" x="0.2970873786407767"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="2" index="1" y="1.4" x="-3.9"/>
+			<Keyframe rotation="4.2" index="2" y="2.75" x="-7.8"/>
+			<Keyframe rotation="-2.5" index="3" y="-15.7" x="-18.05"/>
+			<Keyframe rotation="-9" index="4" y="-34" x="-28.3"/>
+			<Keyframe rotation="-15.5" index="5" y="-52.45" x="-38.5" scaleY="0.98"/>
+			<Keyframe rotation="-22.1" index="6" y="-70.8" x="-48.75"/>
+			<Keyframe rotation="-11" index="7" y="-35.4" x="-24.35" scaleY="1"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="5.35" x="-10.7" scaleY="1" instanceName="Body" symbolName="Body">
+					<dimensions>
+						<geom:Rectangle top="0" height="80.3" left="0" width="153.35"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.4993773349937734" x="0.5001630257580698"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-20.1" index="1" y="-12.5" x="-3.75"/>
+			<Keyframe rotation="-40.4" index="2" y="-25" x="-7.5"/>
+			<Keyframe rotation="-23.8" index="3" y="-25" x="-7.45"/>
+			<Keyframe rotation="-7.3" index="4" y="-25.05" x="-7.4"/>
+			<Keyframe rotation="9.1" index="5" y="-24.95" x="-7.45"/>
+			<Keyframe rotation="25.8" index="6" y="-25" x="-7.5"/>
+			<Keyframe rotation="12.8" index="7" y="-12.45" x="-3.7"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="-14.65" x="-80.3" scaleY="1" instanceName="Tail" symbolName="TailCodeAnimated">
+					<dimensions>
+						<geom:Rectangle top="-3.35" height="119.8" left="-33.8" width="41.9"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.027963272120200337" x="0.8066825775656324"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe index="1" y="0" x="0"/>
+			<Keyframe index="2" y="0" x="0"/>
+			<Keyframe index="3" y="0" x="0"/>
+			<Keyframe index="4" y="0" x="0"/>
+			<Keyframe index="5" y="0" x="0"/>
+			<Keyframe index="6" y="0" x="0"/>
+			<Keyframe index="7" y="0" x="0"/>
+			<Keyframe index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="-25.5" frameRate="31" scaleX="1" elementType="movie clip" y="97.1" x="-59.15" scaleY="1" instanceName="Back_LHoof" symbolName="Back_LHoof">
+					<dimensions>
+						<geom:Rectangle top="0.05" height="29.65" left="-0.05" width="19.8"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.17706576728499157" x="0.4621212121212121"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-0.8" index="1" y="0.05" x="8.9"/>
+			<Keyframe rotation="-1.7" index="2" y="0.2" x="17.9" scaleY="0.98"/>
+			<Keyframe rotation="10.2" index="3" y="-18.15" x="6.1"/>
+			<Keyframe rotation="22.2" index="4" y="-36.55" x="-5.7"/>
+			<Keyframe rotation="33.8" index="5" y="-54.9" x="-17.35"/>
+			<Keyframe rotation="45.8" index="6" y="-73.2" x="-29.05"/>
+			<Keyframe rotation="23" index="7" y="-36.6" x="-14.5" scaleY="1"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="-37.1" frameRate="31" scaleX="1" elementType="movie clip" y="34.95" x="-58.8" scaleY="1" instanceName="Back_LThigh" symbolName="Back_LThigh">
+					<dimensions>
+						<geom:Rectangle top="-0.2" height="45.8" left="-2.3" width="52.05"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.48799126637554585" x="0.5350624399615754"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-0.2" index="1" y="-9.05" x="11.15" scaleY="0.98"/>
+			<Keyframe rotation="-0.5" scaleX="1.1" index="2" y="-18.25" x="22.25" scaleY="0.97"/>
+			<Keyframe rotation="12" index="3" y="-30.35" x="13.95"/>
+			<Keyframe rotation="24.6" index="4" y="-42.45" x="5.55"/>
+			<Keyframe rotation="37.1" index="5" y="-54.6" x="-2.85"/>
+			<Keyframe rotation="49.6" index="6" y="-66.75" x="-11.2"/>
+			<Keyframe rotation="24.8" scaleX="1" index="7" y="-33.3" x="-5.55" scaleY="0.98"/>
+			<Keyframe rotation="0" index="8" y="0" x="0" scaleY="1"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="-22.9" frameRate="31" scaleX="1" elementType="movie clip" y="58" x="-68.15" scaleY="1" instanceName="Back_LCalf" symbolName="Back_LCalf">
+					<dimensions>
+						<geom:Rectangle top="0.05" height="46.85" left="0.05" width="29"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.12913553895410884" x="0.5517241379310345"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="0.3" index="1" y="1.9" x="8.9"/>
+			<Keyframe rotation="0.4" index="2" y="3.65" x="17.75"/>
+			<Keyframe rotation="-7.2" index="3" y="-13.8" x="2.65" scaleY="0.98"/>
+			<Keyframe rotation="-14.7" index="4" y="-31.35" x="-12.55"/>
+			<Keyframe rotation="-22.2" index="5" y="-48.75" x="-27.75"/>
+			<Keyframe rotation="-29.8" index="6" y="-66.25" x="-42.9"/>
+			<Keyframe rotation="-14.9" index="7" y="-33.05" x="-21.4" scaleY="1"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="0" frameRate="31" scaleX="1" elementType="movie clip" y="104.75" x="52.05" scaleY="1" instanceName="Front_LHoof" symbolName="Front_LHoof">
+					<dimensions>
+						<geom:Rectangle top="-0.05" height="23" left="0" width="25.2"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.5" x="0.4980158730158731"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="45.9" index="1" y="-45.85" x="6"/>
+			<Keyframe rotation="91.7" index="2" y="-91.7" x="11.95" scaleY="0.98"/>
+			<Keyframe rotation="89" index="3" y="-75.2" x="2.1"/>
+			<Keyframe rotation="86.2" index="4" y="-58.7" x="-7.55"/>
+			<Keyframe rotation="83.5" index="5" y="-42.25" x="-17.25"/>
+			<Keyframe rotation="80.6" index="6" y="-25.75" x="-27"/>
+			<Keyframe rotation="40.3" index="7" y="-12.8" x="-13.5" scaleY="1"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="-12.7" frameRate="31" scaleX="1" elementType="movie clip" y="26.25" x="43.6" scaleY="1" instanceName="Front_LThigh" symbolName="Front_LThigh">
+					<dimensions>
+						<geom:Rectangle top="-0.05" height="54.1" left="0" width="29.05"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.22181146025878004" x="0.4853700516351119"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="-33.2" index="1" y="-31.55" x="-2.45"/>
+			<Keyframe rotation="-66.4" index="2" y="-63.15" x="-5"/>
+			<Keyframe rotation="-55.5" index="3" y="-49.9" x="-5.7"/>
+			<Keyframe rotation="-44.5" index="4" y="-36.65" x="-6.25"/>
+			<Keyframe rotation="-33.5" index="5" y="-23.45" x="-6.9"/>
+			<Keyframe rotation="-22.6" index="6" y="-10.15" x="-7.55"/>
+			<Keyframe rotation="-11.1" index="7" y="-5.05" x="-3.75"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+
+		<Motion xmlns="fl.motion.*" xmlns:filters="flash.filters.*" xmlns:geom="flash.geom.*" duration="9">
+			<source>
+				<Source rotation="5.1" frameRate="31" scaleX="1" elementType="movie clip" y="59.7" x="43.6" scaleY="1" instanceName="Front_LCalf" symbolName="Front_LCalf">
+					<dimensions>
+						<geom:Rectangle top="0.4" height="47.05" left="0.05" width="16.35"/>
+					</dimensions>
+					<transformationPoint>
+						<geom:Point y="0.10626992561105209" x="0.474006116207951"/>
+					</transformationPoint>
+				</Source>
+			</source>
+ 
+			<Keyframe index="0"/>
+			<Keyframe rotation="5.5" index="1" y="-41.05" x="16.1"/>
+			<Keyframe rotation="11.3" index="2" y="-82" x="32.15"/>
+			<Keyframe rotation="17" index="3" y="-64.55" x="25.15" scaleY="0.98"/>
+			<Keyframe rotation="22.7" index="4" y="-47.1" x="18.2"/>
+			<Keyframe rotation="28.7" index="5" y="-29.65" x="11.05"/>
+			<Keyframe rotation="34.5" index="6" y="-12.2" x="4.15"/>
+			<Keyframe rotation="17.2" index="7" y="-6.15" x="2.1" scaleY="1"/>
+			<Keyframe rotation="0" index="8" y="0" x="0"/>
+		</Motion>
+	</parts>
+</Animation>

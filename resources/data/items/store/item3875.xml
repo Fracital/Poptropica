@@ -1,0 +1,37 @@
+<item id="3875">
+		<type>store</type>
+		<subType>general</subType>
+
+		<buttons>
+			<btn>
+					<label>COSTUMIZE</label>
+					<actions>
+					<action type="costumize"/>
+				</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Sparkling Snow</value>
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+		
+		<looks>
+			<look>
+				<marks>ppromqueen1</marks>
+				<mouth>sponsor_selenag</mouth>
+				<facial>store_sparkling_snow</facial>
+				<hair>store_sparkling_snow</hair>
+				<pants>store_sparkling_snow</pants>
+				<shirt>store_sparkling_snow</shirt>
+				<overshirt>store_sparkling_snow</overshirt>
+			</look>
+		</looks> 
+	
+	
+	
+</item>

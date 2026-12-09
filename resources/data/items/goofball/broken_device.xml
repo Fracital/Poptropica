@@ -1,0 +1,51 @@
+<item id="broken_device">
+	<type>island</type>
+	<subType>goofball</subType>
+	<contentClass>
+		<className>game.ui.card.MultiFrameContentView</className>
+		<parameters>
+			<param>items/goofball/broken_device.zip</param>
+		</parameters>
+	</contentClass>
+
+	<textfields>
+		<text id="title">
+			<conditional id="found_crystal" isTrue="false"/>
+			<value>Broken Device</value>
+		</text>
+		<text id="instructions">
+			<conditional id="found_crystal" isTrue="false"/>
+			<value>Missing some key parts.</value>
+			<size>18</size>
+			<y>111</y>
+		</text>
+		<text id="title">
+			<conditional id="found_crystal" isTrue="true"/>
+			<value>Blandify Device</value>
+		</text>
+		<text id="instructions">
+			<conditional id="found_crystal" isTrue="true"/>
+			<value>Repaired and ready to use.</value>
+			<size>18</size>
+			<y>111</y>
+		</text>
+	</textfields>
+
+	<conditionals>
+		<conditional type="checkEvents" id="found_device">
+			<parameters>
+				<param id="event">started</param>
+				<param id="true">broken</param>
+			</parameters>
+		</conditional>
+		<conditional type="checkEvents" id="found_crystal">
+			<parameters>
+				<param id="event">got_crystal</param>
+				<param id="true">fixed</param>
+			</parameters>
+		</conditional>
+	</conditionals>
+	<assets>
+		<asset id="cardBack"/>
+	</assets>
+</item>

@@ -1,0 +1,39 @@
+<item id="3814"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Water Fight</value>
+		</text>
+		<text id="memberinstructions"> <!-- Change any member instructions -->
+			<web>Tap space bar to squirt water!</web>
+			<mobile>Press action button to squirt water!</mobile>
+			<y>66</y>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look> <!-- Only list what you want to change -->
+			<shirt>store_water_fight</shirt>
+			<hair>store_water_fight</hair>
+			<facial>store_water_fight</facial>
+			<item>store_water_fight</item>
+			<pants>store_water_fight</pants>
+		</look>
+	</looks>
+
+</item>

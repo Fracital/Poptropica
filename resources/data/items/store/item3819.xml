@@ -1,0 +1,35 @@
+<item id="3819"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>High Adventure</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look> <!-- Only list what you want to change -->
+			<mouth>wwprospector</mouth>
+			<facial>store_adventure_hiker</facial>
+			<hair>store_adventure_hiker</hair>
+			<pants>store_adventure_hiker</pants>
+			<shirt>store_adventure_hiker</shirt>
+			<overshirt>store_adventure_hiker</overshirt>
+		</look>
+	</looks>
+
+</item>

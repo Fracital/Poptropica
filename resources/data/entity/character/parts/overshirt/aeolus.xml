@@ -1,0 +1,10 @@
+<part>
+	<id>aeolus</id>
+	<type>overshirt</type>
+	<costumizable>false</costumizable>
+	<specialAbility>
+		<className>game.data.specialAbility.islands.myth.FlyUp</className>
+		<useButton>true</useButton>
+		<triggerable>true</triggerable>
+	</specialAbility>
+</part>

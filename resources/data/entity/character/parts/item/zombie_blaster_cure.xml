@@ -1,0 +1,30 @@
+<part>
+	<id>zombie_blaster_cure</id>
+	<type>item</type>
+	<components>
+		<component class="game.components.entity.character.part.item.ItemMotion"></component>
+  	</components>
+  	<specialAbility>
+  		<className>game.systems.specialAbility.character.Zombify</className>
+		<triggerable>true</triggerable>
+		<useButton>true</useButton>
+		<parameters>
+			<param id="zipPath">scenes/zomberry2/shared/projectile.zip</param>
+			<param id="hideInHand">false</param>
+			<param id="actionClass">game.data.animation.entity.character.Salute</param>
+			<param id="reloadClass">game.data.animation.entity.character.TwirlPistol</param>
+			<param id="triggerLabel">raised</param>
+			<param id="shootSounds">lotion_squeeze_01.mp3,lotion_squeeze_02.mp3,lotion_squeeze_03.mp3</param>
+			<param id="landSounds">fs_squishy_muck_01.mp3,fs_squishy_muck_02.mp3,fs_squishy_muck_03.mp3</param>
+			<!-- 
+	  		<param id="speedX">500</param>
+	  		<param id="speedY">-100</param>
+	  		 -->
+	  		<param id="offsetX">80</param>
+	  		<param id="offsetY">-45</param>
+	  		<param id="cure">true</param>
+	  		<param id="applyCollision">true</param>
+	  		<param id="ammo">5</param>
+		</parameters>
+	</specialAbility>
+</part>

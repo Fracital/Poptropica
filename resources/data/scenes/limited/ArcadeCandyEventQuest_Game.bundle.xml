@@ -1,0 +1,578 @@
+<merged>/file><file path="/hits.xml">
+	<hits>
+		<hit color="0xff6600" id="wall">
+			<component type="wall"/>
+		</hit>
+		<hit color="0xffff00" id="ceiling">
+			<component type="ceiling"/>
+		</hit>
+		<hit id="baseGround" platform="true">
+			<component type="platform"/>
+		</hit>
+		<hit color="0x00FF00" id="candy" platform="true">
+			<component type="platform"/>
+		</hit>
+		<hit id="bounce" color="0xff0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b1_hit" color="0xff0010" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b2_hit" color="0xff0020" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b3_hit" color="0xff0030" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b4_hit" color="0xff0040" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b5_hit" color="0xff0050" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b6_hit" color="0xff0060" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b7_hit" color="0xff0070" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b8_hit" color="0xff0080" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b9_hit" color="0xff0090" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b10_hit" color="0xff00a0" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b11_hit" color="0xff00b0" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b12_hit" color="0xff00c0" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b13_hit" color="0xff00d0" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b14_hit" color="0xff00e0" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b15_hit" color="0xff00f0" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b16_hit" color="0xef0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b17_hit" color="0xdf0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b18_hit" color="0xcf0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b19_hit" color="0xbf0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b20_hit" color="0xaf0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b21_hit" color="0x9f0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b22_hit" color="0x8f0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b23_hit" color="0x7f0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b24_hit" color="0x6f0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b25_hit" color="0x5f0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b26_hit" color="0x4f0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b27_hit" color="0x3f0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b28_hit" color="0x2f0000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b29_hit" color="0xff1000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b30_hit" color="0xff2000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b31_hit" color="0xff3000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b32_hit" color="0xff4000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b33_hit" color="0xff5000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b34_hit" color="0xff6000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b35_hit" color="0xff7000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b36_hit" color="0xff8000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b37_hit" color="0xff9000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b38_hit" color="0xffa000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b39_hit" color="0xffb000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b40_hit" color="0xffc000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b41_hit" color="0xffd000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+		<hit id="b42_hit" color="0xffe000" platform="true">
+			<component type="bounce">
+				<velocity>
+					<x>0</x>
+					<y>-1100</y>
+				</velocity>
+			</component>
+		</hit>
+	</hits>
+</file>
+
+<file path="/dialog.xml"><dialogs>
+	<character id="player">
+		<statement id="tasty">Looks tasty but I'm here to set the kids free.</statement>
+		<statement id="noprob" triggerEvent="triggerEvent" triggerEventArgs="start">No problem.</statement>
+	</character>
+	<character id="witch">
+		<statement id="nom" >Did you come to eat my palace and my friends too?</statement>
+		<statement id="challenge">You'll have to beat my challenge.</statement>
+		<statement id="trail">Follow my trail of gumdrops to the top of my treat tower.</statement>
+		<statement id="all">You must collect every last one to set them free.</statement>
+	</character>
+</dialogs></file>
+
+<file path="/npcs.xml"><npcs>
+	<npc id="witch" variant="movieclip">
+		<movieClip>limited/ArcadeCandyEventQuest/witchy_npc.zip</movieClip> <!-- *** Path to NPC zip in quest folder -->
+		<talkMouth>pabloMouth</talkMouth>
+		<direction>right</direction>
+		<position>
+			<x>560</x> <!-- from left edge of ad unit -->
+			<y>3711</y> <!-- add 5 pixels to custom Y value -->
+		</position>
+		<faceSpeaker>false</faceSpeaker>
+	</npc>
+</npcs></file>
+
+<file path="/events.xml"><events>
+	<!-- this feels ass backwards -->
+	<group type="triggered" id="ArcadeCandyEventQuest">
+		<event>
+			<param1 id="action">setCameraTarget</param1>
+			<param2 id="entity">player</param2>
+		</event>
+		<event>
+			<param1 id="action">wait</param1>
+			<param2 id="entity">1</param2>
+		</event>
+		<event>
+			<param1 id="action">setCameraTarget</param1>
+			<param2 id="entity">cageAnim2</param2>
+		</event>
+		<event>
+			<param1 id="action">wait</param1>
+			<param2 id="entity">1</param2>
+		</event>
+		<event>
+			<param1 id="action">hide</param1>
+			<param2 id="entity">cageAnim1</param2>
+		</event>
+		<event>
+			<param1 id="action">playAnim</param1>
+			<param2 id="entity">cageAnim1</param2>
+			<param3 id="entity">smoke</param3>
+			<param4 id="entity">disappear</param4>
+		</event>
+		<event>
+			<param1 id="action">talk</param1>
+			<param2 id="entity">player</param2>
+			<param3 id="id">noprob</param3>
+		</event>
+		<event>
+			<param1 id="action">talk</param1>
+			<param2 id="entity">witch</param2>
+			<param3 id="id">all</param3>
+		</event>
+		<event>
+			<param1 id="action">talk</param1>
+			<param2 id="entity">witch</param2>
+			<param3 id="id">trail</param3>
+		</event>
+		<event>
+			<param1 id="action">talk</param1>
+			<param2 id="entity">witch</param2>
+			<param3 id="id">challenge</param3>
+		</event>
+		<event>
+			<param1 id="action">talk</param1>
+			<param2 id="entity">player</param2>
+			<param3 id="id">tasty</param3>
+		</event>
+		<event>
+			<param1 id="action">talk</param1>
+			<param2 id="entity">witch</param2>
+			<param3 id="id">nom</param3>
+		</event>
+		<event>
+			<param1 id="action">lockInput</param1>
+		</event>
+	</group>
+	<group type="triggered" id="return">
+		<event>
+			<param1 id="action">hide</param1>
+			<param2 id="entity">cageAnim1</param2>
+		</event>
+	</group>
+	<group type="triggered" id="win">
+		<event>
+			<param1 id="action">hide</param1>
+			<param2 id="entity">cageAnim2</param2>
+		</event>
+		<event>
+			<param1 id="action">playAnim</param1>
+			<param2 id="entity">cageAnim2</param2>
+			<param3 id="entity">smoke</param3>
+			<param4 id="entity">disappear</param4>
+		</event>
+		<event>
+			<param1 id="action">setCameraTarget</param1>
+			<param2 id="entity">cageAnim2</param2>
+		</event>
+	</group>
+</events></file>
+
+<file path="/sounds.xml"><sounds>
+	<sound type="music">
+		<asset loop="true">twitch_game.mp3</asset>
+	</sound>
+	<sound action="impact" type="effects">
+		<asset id="baseGround">ls_plastic_01.mp3, ls_plastic_02.mp3</asset>
+		<asset id="bounce">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b1_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b2_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b3_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b4_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b5_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b6_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b7_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b8_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b9_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b10_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b11_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b12_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b13_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b14_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b15_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b16_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b17_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b18_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b19_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b20_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b21_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b22_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b23_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b24_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b25_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b26_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b27_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b28_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b29_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b30_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b31_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b32_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b33_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b34_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b35_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b36_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b37_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b38_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b39_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b40_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b41_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+		<asset id="b42_hit">ls_bounce_01.mp3, ls_bounce_02.mp3, ls_bounce_03.mp3</asset>
+	</sound>
+	<sound action="step" type="effects">
+		<asset id="baseGround">ls_linoleum_01.mp3, ls_linoleum_02.mp3</asset>
+	</sound>
+</sounds></file>
+
+<file path="/scene.xml"><scene>
+	<sceneType>adinterior</sceneType>
+	<cameraLimits>
+		<left>0</left>
+		<top>0</top>
+		<right>1475</right>
+		<bottom>3850</bottom>		
+	</cameraLimits>
+	<bounds>
+		<left>180</left>
+		<top>0</top>
+		<right>1295</right>
+		<bottom>3822</bottom>
+	</bounds>
+	<data>dialog.xml,doors.xml,npcs.xml,sounds.xml,hits.xml,custom.xml</data>
+	<assets>bundle.zip</assets>
+	<layers>
+		<layer>
+			<asset>background.zip</asset>
+		</layer>
+		<layer>
+			<asset>bitmap_hits.zip</asset>
+		</layer>
+		<layer hit="true">
+			<asset>interactive.zip</asset>
+		</layer>
+	</layers>
+	<player>
+		<defaultPosition>
+			<x>704</x>
+			<y>3704</y>
+		</defaultPosition>
+		<defaultDirection>left</defaultDirection>
+	</player>
+	<saveLocation>false</saveLocation>
+</scene></file>
+
+<file path="/game.xml"><game>
+	<className>CollectionGame</className>
+	<itemName>gumdrop</itemName> <!-- for text display -->
+	<returnX>3220</returnX>
+	<returnY>1400</returnY>
+	<winPhrase>I found all the gumdrops!</winPhrase>
+	<rewardEvent>candy_event_complete</rewardEvent>
+	<awardCard>3784</awardCard>
+	<endDelay>3</endDelay>
+</game></file>
+
+</merged>

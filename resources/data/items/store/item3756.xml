@@ -1,0 +1,66 @@
+<item id="3756"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+
+	<contentClass>
+		<className>game.ui.card.MovieClipContentView</className>
+		<parameters>
+			<param>items/store/item3756.zip</param>
+		</parameters>
+	</contentClass>
+	
+  <buttons>
+  		<btn>
+  			<index>0</index>
+			<conditional id="hasLook" isTrue="false"/>
+    		<label>USE</label>
+    		<actions>
+				<action type="applyLook"/>
+			</actions>
+  		</btn>
+  		<btn>
+  			<index>0</index>
+ 			<conditional id="hasLook" isTrue="true"/>
+    		<label>PUT AWAY</label>
+    		<actions>
+				<action type="removeLook"/>
+			</actions>
+  		</btn>
+  	</buttons>
+	
+		
+	<radiobuttons>
+		<btn>
+			<color>0xffffff</color>
+			<val>0</val>
+		</btn>
+		<btn>
+			<color>0x7d8484</color>
+			<val>1</val>
+		</btn>
+	 </radiobuttons>
+	 
+  	<textfields>
+		<text id="storeTitle">
+			<value>Mood Clouds</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+	</assets>
+
+	<conditionals>
+    	<conditional type="hasLook" />
+    </conditionals>
+	
+	<looks>
+		<look> <!-- Only list what you want to change -->
+			  <marks>store_mood_cloud_happy</marks>
+		</look>
+		<look> <!-- Only list what you want to change -->
+			  <marks>store_mood_cloud_sad</marks>
+		</look>
+	</looks>
+
+</item>

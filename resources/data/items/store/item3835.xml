@@ -1,0 +1,38 @@
+<item id="3835"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Star Hero</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+		  <mouth>shark</mouth>
+			<item>fan_star_hero</item>
+		  <facial>fan_star_hero</facial>
+		  <hair>fan_star_hero</hair>
+		  <shirt>fan_star_hero</shirt>
+		  <pants>june_outfit_b2</pants>
+			<item>fan_star_hero</item>
+			<overshirt>fan_star_hero</overshirt>
+			<pack>fan_star_hero</pack>
+		</look>
+	</looks>
+
+</item>

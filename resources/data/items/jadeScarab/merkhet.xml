@@ -1,0 +1,48 @@
+<item id="merkhet">
+	<type>island</type>
+	<subType>jadeScarab</subType>
+	
+	<textfields>
+ 		<text>
+			<value>Merkhet</value>
+		</text>
+		<text id="instructions">
+			<value>Tracks the paths of stars across the night's sky.</value>
+			<size>18</size>
+			<y>90</y>
+		</text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack"/>
+		<asset id="cardContent"/>
+	</assets>
+	
+	<buttons>
+		<btn>
+			<label>USE</label>
+			<actions>
+				<action type="triggerEvent">
+					<conditional id="inScene" isTrue="true"/>
+					<parameters>
+						<param id="event">use_merkhet</param>
+					</parameters>
+				</action>
+				<action type="triggerEvent">
+					<conditional id="inScene" isTrue="false"/>
+					<parameters>
+						<param id="event">no_use</param>
+					</parameters>
+				</action>
+			</actions>
+		</btn>
+	</buttons>
+	
+	<conditionals>
+		<conditional type="inScene">
+			<parameters>
+				<param id="validScenes">game.scenes.jadeScarab.tombEntrance.TombEntrance</param>
+			</parameters>
+		</conditional>
+	</conditionals>
+</item>

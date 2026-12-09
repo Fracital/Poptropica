@@ -1,0 +1,32 @@
+<item id="3866"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Reindeer Ready</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<hair>store_reindeer_ready</hair>
+			<shirt>store_reindeer_ready</shirt>
+			<pants>sears5</pants>
+		</look>
+	</looks>
+
+</item>

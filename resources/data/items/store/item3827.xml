@@ -1,0 +1,33 @@
+<item id="3827"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Gymnast Outfit</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+		  <mouth>ppromking1</mouth>
+			<marks>priding1</marks>
+		  <hair>greeklady</hair>
+		  <overpants>store_gymnist</overpants>
+			</look>
+	</looks>
+
+</item>

@@ -1,0 +1,29 @@
+<item id="5364">
+		<type>store</type>
+		<subType>general</subType>
+
+		<buttons>
+			<btn>
+					<label>APPLY LOOK</label>
+					<actions>
+					<action type="applyLook"/>
+				</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Gardening Hat</value>
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+		
+	<looks>
+		<look>
+			<facial>mem_gardener_hat</facial>
+		</look>
+	</looks> 
+	
+</item>

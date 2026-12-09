@@ -1,0 +1,37 @@
+<item id="3855"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Scuba Adventure</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<marks>store_scuba_adventure</marks>
+			<mouth>sponsoredith</mouth>
+			<facial>store_scuba_adventure</facial>
+			<pants>store_scuba_adventure</pants>
+			<overshirt>store_scuba_adventure</overshirt>
+			<item>store_scuba_adventure</item>
+			<pack>store_scuba_adventure</pack>
+
+		</look>
+	</looks>
+
+</item>

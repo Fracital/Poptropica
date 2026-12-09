@@ -1,0 +1,9 @@
+<specialAbility id="mittens">
+	<save>true</save>
+	<className>game.data.specialAbility.islands.survival.SetHandParts</className>
+	<parameters>
+		<param id="front">mitten_front</param>
+		<param id="back">mitten_back</param>
+	</parameters>
+	<validIslands>survival1</validIslands>
+</specialAbility>

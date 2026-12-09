@@ -1,0 +1,38 @@
+<item id="3033">
+	<type>store</type>
+	<subType>general</subType>
+	<contentClass> <!-- This displays avatar  -->
+		<className>game.ui.card.CharacterContentView</className>
+	</contentClass>
+	<textfields>
+			<text id="storeTitle">
+					<value>Medusa</value>
+			</text>
+			<text id="storeInstructions">
+					<value>Give somebody a really bad hair day!</value>
+			</text>
+		</textfields>
+	<specials>
+			<specialAbility>turn_npcs_to_medusa</specialAbility>
+		</specials>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+	
+	<buttons>
+		<btn>
+				<label>SELECT CHARACTER</label>
+				<actions>
+				<action type="applyLook">
+				</action>
+			</actions>
+			</btn>
+		</buttons>
+	
+		<looks>
+			<look>
+		 	<marks>player_medusa</marks>
+		 	</look> 
+	</looks>
+</item>

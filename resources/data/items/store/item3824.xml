@@ -1,0 +1,35 @@
+<item id="3824"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Tennis Outfit</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+		  <mouth>sponsortsbrjess</mouth>
+		  <facial>store_tennis</facial>
+		  <hair>sponsortinkerbell4</hair>
+		  <shirt>pangel</shirt>
+		  <pants>sponsor_dorkdiaries</pants>
+		  <item>store_tennis</item>
+		</look>
+	</looks>
+
+</item>

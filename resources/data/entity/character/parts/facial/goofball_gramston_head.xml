@@ -1,0 +1,12 @@
+<part>
+	<id>goofball_gramston_head</id>
+	<type>facial</type>
+	<costumizable>false</costumizable>
+	<hide>
+		<part>head</part>
+		<part>eyes</part>
+		<part>hair</part>
+		<part>mouth</part>
+		<part>marks</part>
+		</hide>
+</part>

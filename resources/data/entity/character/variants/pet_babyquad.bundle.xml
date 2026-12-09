@@ -1,0 +1,299 @@
+<merged><file path="/rigDefault.xml"><character assetPath="entity/pet_babyquad/" dataPath="entity/pet_babyquad/parts/" variant="pet_babyquad">
+	<parts>
+		<part optional="true" id="tail">
+			<joint animDriven="true">tail</joint>
+			<partType>tail</partType>
+		</part>
+		<part id="calf4">
+			<joint animDriven="true">calf4</joint>
+			<partType>calf</partType>
+		</part>
+		<part id="thigh4">
+			<joint animDriven="true">thigh4</joint>
+			<partType>thigh</partType>
+		</part>
+		<part id="paw4">
+			<joint animDriven="true">paw4</joint>
+			<partType>paw</partType>
+		</part>
+		<part id="calf2">
+			<joint animDriven="true">calf2</joint>
+			<partType>calf</partType>
+		</part>
+		<part id="thigh2">
+			<joint animDriven="true">thigh2</joint>
+			<partType>thigh</partType>
+		</part>
+		<part id="paw2">
+			<joint animDriven="true">paw2</joint>
+			<partType>paw</partType>
+		</part>
+		<part id="bodySkin">
+			<joint animDriven="true">body</joint>
+			<partType>bodySkin</partType>
+		</part>
+		<part id="calf3">
+			<joint animDriven="true">calf3</joint>
+			<partType>calf</partType>
+		</part>
+		<part id="thigh3">
+			<joint animDriven="true">thigh3</joint>
+			<partType>thigh</partType>
+		</part>
+		<part id="paw3">
+			<joint animDriven="true">paw3</joint>
+			<partType>paw</partType>
+		</part>
+		<part id="calf1">
+			<joint animDriven="true">calf1</joint>
+			<partType>calf</partType>
+		</part>
+		<part id="thigh1">
+			<joint animDriven="true">thigh1</joint>
+			<partType>thigh</partType>
+		</part>
+		<part id="paw1">
+			<joint animDriven="true">paw1</joint>
+			<partType>paw</partType>
+		</part>
+		<part id="neck">
+			<joint ignoreRotation="true" animDriven="true">neck</joint>
+		</part>
+		<part id="overbody">
+			<joint animDriven="true">body</joint>
+			<partType>overbody</partType>
+		</part>
+		<part optional="true" id="marks">
+			<joint>head</joint>
+			<partType>marks</partType>
+		</part>
+		<part optional="true" id="hat">
+			<joint>head</joint>
+			<partType>hat</partType>
+		</part>
+		<part id="headSkin">
+			<joint>head</joint>
+			<partType>headSkin</partType>
+		</part>
+		<part optional="true" id="eyes">
+			<joint>head</joint>
+			<partType>eyes</partType>
+		</part>
+		<part optional="true" id="mouth">
+			<joint>head</joint>
+			<partType>mouth</partType>
+		</part>
+		<part optional="true" id="facial">
+			<joint>head</joint>
+			<partType>facial</partType>
+		</part>
+	</parts>
+</character></file><file path="/springConfig.xml"><springSet beingType="creature">
+	<springData>
+		<part>head</part>
+		<leader>neck</leader>
+		<spring>0.5</spring>
+		<damp>0.55</damp>
+		<rotateByLeader>true</rotateByLeader>
+		<offsetX>0</offsetX>
+		<offsetY>0</offsetY>
+	</springData>
+	
+	<springData>
+		<part>hair</part>
+		<leader>head</leader>
+		<spring>0.4</spring>
+		<damp>0.5</damp>
+		<rotateByLeader>true</rotateByLeader>
+		<offsetX>0</offsetX>
+		<offsetY>0</offsetY>
+	</springData>
+	
+</springSet></file><file path="/drawLimbConfig.xml"><limbSet variant="pet_babyquad">
+</limbSet></file><file path="/sizeDefault.xml"><size variant="pet_babyquad">
+	<scale>1</scale>
+	<dialogPosition yPercent=".6" xPercent="-.75"/>
+	<edges>
+		<edge top="-41.6" bottom="0" right="20" left="-28"/>
+	</edges>
+</size></file><file path="/skinDefault.xml"><skin beingType="creature" assetPath="entity/pet_babyquad/" dataPath="entity/pet_babyquad/parts/">&gt;
+	<skinParts>
+		
+		<skinPart id="eyes">
+			<part>eyes</part>
+			<value>eyes</value>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="marks">
+			<part>marks</part>
+			<value/>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="mouth">
+			<part>mouth</part>
+			<value/>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="facial">
+			<part>facial</part>
+			<value/>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="hat">
+			<part>hat</part>
+			<value/>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="tail">
+			<part>tail</part>
+			<value>kitten</value>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="paw1">
+			<part>paw1</part>
+			<value>kitten</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="paw2">
+			<part>paw2</part>
+			<value>kitten</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="paw3">
+			<part>paw3</part>
+			<value>kitten</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="paw4">
+			<part>paw4</part>
+			<value>kitten</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="calf1">
+			<part>calf1</part>
+			<value>kitten_front</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="calf2">
+			<part>calf2</part>
+			<value>kitten_front</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="calf3">
+			<part>calf3</part>
+			<value>kitten_back</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="calf4">
+			<part>calf4</part>
+			<value>kitten_back</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="thigh1">
+			<part>thigh1</part>
+			<value>kitten_front</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="thigh2">
+			<part>thigh2</part>
+			<value>kitten_front</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="thigh3">
+			<part>thigh3</part>
+			<value>kitten_back</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="thigh4">
+			<part>thigh4</part>
+			<value>kitten_back</value>
+			<colorSet>
+				<darken/>
+			</colorSet>
+		</skinPart>
+		<skinPart id="head">
+			<part>headSkin</part>
+			<value>kitten</value>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="body">
+			<part>bodySkin</part>
+			<value>kitten</value>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="overbody">
+			<part>overbody</part>
+			<value/>
+			<colorSet/>
+		</skinPart>
+
+		<skinPart id="gender">
+			<value>male</value>
+			<metaData>
+				<state id="gender"/>
+				<applyState id="gender">
+					<part id="eyes"/>
+				</applyState>
+			</metaData>
+		</skinPart>
+		<skinPart id="eyeState">
+			<value>open</value>
+			<metaData>
+				<state id="eyeState"/>
+				<applyState id="eyeState">
+					<part id="eyes"/>
+				</applyState>
+			</metaData>
+		</skinPart>
+
+		<skinPart id="skinColor">
+			<value numeric="true">0xFF9831</value>
+			<colorSet>
+				<colorAspect id="skinColor"/>
+			</colorSet>
+			<metaData>
+				<colors>
+					<color id="skinColor"/>
+				</colors>
+				<applyColors>
+					<applyColor id="skinColor">
+						<part id="body"/>
+						<part id="head"/>
+						<part id="paw1"/>
+						<part id="paw2"/>
+						<part id="paw3"/>
+						<part id="paw4"/>
+						<part id="arm1"/>
+						<part id="arm2"/>
+						<part id="leg1"/>
+						<part id="leg2"/>
+						<part id="tail"/>
+					</applyColor>
+				</applyColors>
+			</metaData>
+		</skinPart>
+		
+	</skinParts>
+</skin></file></merged>

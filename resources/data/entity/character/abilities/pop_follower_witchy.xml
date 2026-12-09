@@ -1,0 +1,38 @@
+<specialAbility id="pop_follower_witchy">
+	<save>true</save>
+	<triggerable>false</triggerable>
+	<useButton>true</useButton>
+	<className>game.data.specialAbility.character.AddPopFollower</className>
+	<parameters>
+		<param id="skinColor">0xbded77</param>
+		<param id="hairColor">0x35110f</param>
+		<param id="mouthFrame">15</param>
+		<param id="facialFrame">limited_little_witchy_follower</param>
+		<param id="hairFrame">23</param>
+		<param id="shirtFrame">limited_little_witchy_follower</param>
+		<param id="pantsFrame">limited_little_witchy_follower</param>
+		<param id="itemFrame">limited_little_witchy_follower</param>
+		<param id="tracking">ArcadeCandyQuest,Little Witchy Magic</param>
+		<param id="audioFile1">resources/sound/effects/magic_chimes.mp3</param>
+		<param id="useSpecialActionBtn">true</param>
+		<param id="clickable">true</param>
+		<param id="scaleSize">.75</param>
+	 </parameters>
+	<actions>
+		<actionChain id="click_actions">
+			<action class="AnimationAction" noWait="true">
+				<parameters>
+					<param id="char" type="entity">popFollower</param>
+					<param id="animationClass" type="class">game.data.animation.entity.character.Salute</param>
+				</parameters>
+			</action>
+			<action class="PartTimelineAction" noWait="true">
+				<parameters>
+					<param id="char" type="entity">popFollower</param>
+					<param id="part" type="string">item</param>
+					<param id="start" type="string">sparkle</param>
+				</parameters>
+			</action>
+		</actionChain>
+	</actions>
+</specialAbility>

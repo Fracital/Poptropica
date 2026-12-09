@@ -1,0 +1,34 @@
+<item id="5324"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+	<buttons>
+			<btn>
+				<index>0</index>
+			<conditional id="hasLook" isTrue="false"/>
+				<label>USE</label>
+				<actions>
+				<action type="applyLook"/>
+			</actions>
+			</btn>
+		</buttons>
+	
+  	<textfields>
+		<text id="storeTitle">
+			<value>Bread Head</value>
+		</text>
+		
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+
+	<looks>
+		<look>
+			<marks>mem_bread_head</marks>
+		</look>
+	</looks>
+
+</item>

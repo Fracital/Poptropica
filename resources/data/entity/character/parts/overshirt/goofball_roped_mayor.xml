@@ -1,0 +1,11 @@
+<part>
+	<id>goofball_roped_mayor</id>
+	<type>overshirt</type>
+	<costumizable>false</costumizable>
+	<hide>
+ <part>arm1</part>
+ <part>arm2</part>
+ <part>hand1</part>
+ <part>hand2</part>
+</hide>
+</part>

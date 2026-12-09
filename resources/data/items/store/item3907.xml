@@ -1,0 +1,39 @@
+<item id="3907"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Homemade</value>
+		</text>
+		<!--<text id="storeInstructions">
+			<web>Tap space bar to activate&#10;this outfit's special action!</web>
+			<mobile>Tap ACTION to activate&#10;this outfit's special action!</mobile>
+		</text>-->
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<shirt>fan_bagman</shirt>
+			<item>fan_bagman</item>
+			<pack>fan_bagman</pack>
+			<pants>fan_bagman</pants>
+			<facial>fan_bagman</facial>
+
+		</look>
+	</looks>
+
+</item>

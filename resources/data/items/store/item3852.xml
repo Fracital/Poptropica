@@ -1,0 +1,33 @@
+<item id="3852"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Denim Delight</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<mouth>15</mouth>
+			<hair>store_denim_delight</hair>
+			<pants>store_denim_delight</pants>
+			<shirt>store_denim_delight</shirt>
+		</look>
+	</looks>
+
+</item>

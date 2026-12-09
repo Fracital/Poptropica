@@ -1,0 +1,48 @@
+<item id="3300">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+  		<btn>
+  			<index>0</index>
+			<conditional id="hasAbility" isTrue="false"/>
+    		<label>USE</label>
+    		<actions>
+				<action type="activatePower" tracking="Mini Astroknight Follower">
+					<parameters>
+					  		<param id="trigger">true</param>
+					</parameters>
+				</action>
+			</actions>
+  		</btn>
+  		<btn>
+  			<index>0</index>
+ 			<conditional id="hasAbility" isTrue="true"/>
+    		<label>PUT AWAY</label>
+    		<actions>
+				<action type="deactivatePower"/>
+			</actions>
+  		</btn>
+  	</buttons>
+	
+  	<textfields>
+		<text id="storeTitle">
+			<value>Mini Astroknight</value>
+			<size>28</size>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		<!--<asset id="cardContent" /> <!-- Will use content bin/assets/items/limited/item9999.zip -->
+	</assets>
+  	
+	<conditionals>
+    	<conditional type="hasAbility" />
+    </conditionals>
+    
+    <specials>
+		<specialAbility>follower_miniastroknight</specialAbility>
+	</specials>
+</item>

@@ -1,0 +1,133 @@
+<merged><file path="/rigDefault.xml"><character assetPath="entity/character/" dataPath="entity/character/parts/" variant="head">
+	<parts>
+		<part optional="true" id="hair">
+			<joint>hair</joint>
+			<partType>hair</partType>
+		</part>
+		<part id="headSkin">
+			<joint>head</joint>
+			<partType>headSkin</partType>
+		</part>
+		<part optional="true" id="marks">
+			<joint>head</joint>
+			<partType>marks</partType>
+		</part>
+		<part optional="true" id="eyes">
+			<joint>head</joint>
+			<partType>eyes</partType>
+		</part>
+		<part optional="true" id="mouth">
+			<joint>head</joint>
+			<partType>mouth</partType>
+		</part>
+		<part optional="true" id="facial">
+			<joint>head</joint>
+			<partType>facial</partType>
+		</part>
+	</parts>
+</character></file><file path="/springConfig.xml"><springSet beingType="head">
+	
+	<springData>
+		<part>hair</part>
+		<leader>head</leader>
+		<spring>1.5</spring>
+		<damp>0.35</damp>
+		<rotateByLeader>true</rotateByLeader>
+		<offsetX>11</offsetX>
+		<offsetY>-10</offsetY>
+	</springData>
+	
+</springSet></file><file path="/drawLimbConfig.xml"><limbSet variant="head">
+</limbSet></file><file path="/sizeDefault.xml"><size variant="human">
+	<scale>.35</scale>
+	<dialogPosition yPercent="1" xPercent="0"/>
+	<edges>
+		<edge top="-45" bottom="45" right="75" left="-75"/>
+	</edges>
+</size></file><file path="/skinDefault.xml"><skin beingType="head" assetPath="entity/character/" dataPath="entity/character/parts/">
+	<skinParts>
+		<skinPart id="eyes">
+			<part>eyes</part>
+			<value>eyes</value>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="marks">
+			<part>marks</part>
+			<value/>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="mouth">
+			<part>mouth</part>
+			<value/>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="facial">
+			<part>facial</part>
+			<value/>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="hair">
+			<part>hair</part>
+			<value/>
+			<colorSet/>
+		</skinPart>
+		<skinPart id="head">
+			<part>headSkin</part>
+			<value>headskin</value>
+			<colorSet/>
+		</skinPart>
+		
+		<skinPart id="gender">
+			<value>male</value>
+			<metaData>
+				<state id="gender"/>
+				<applyState id="gender">
+					<part id="eyes"/>
+				</applyState>
+			</metaData>
+		</skinPart>
+		<skinPart id="eyeState">
+			<value>squint</value>
+			<metaData>
+				<state id="eyeState"/>
+				<applyState id="eyeState">
+					<part id="eyes"/>
+				</applyState>
+			</metaData>
+		</skinPart>
+		
+		<skinPart id="skinColor">
+			<value numeric="true">0xFFCC66</value>
+			<colorSet>
+				<colorAspect id="skinColor"/>
+			</colorSet>
+			<metaData>
+				<colors>
+					<color id="skinColor"/>
+				</colors>
+				<applyColors>
+					<applyColor id="skinColor">
+						<part id="head"/>
+					</applyColor>
+				</applyColors>
+			</metaData>
+		</skinPart>
+		<skinPart id="hairColor">
+			<value numeric="true">0x7C5E23</value>
+			<colorSet>
+				<colorAspect id="hairColor"/>
+			</colorSet>
+			<metaData>
+				<colors>
+					<color id="hairColor"/>
+				</colors>
+				<applyColors>
+					<applyColor id="hairColor">
+						<part id="hair"/>
+					</applyColor>
+				</applyColors>
+			</metaData>
+		</skinPart>
+		
+	</skinParts>
+</skin></file></merged>

@@ -1,0 +1,41 @@
+<item id="3896"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Demon Mischief</value>
+		</text>
+		<text id="memberinstructions"> <!-- Change any member instructions -->
+			<web>Tap space bar to bite</web>
+			<mobile>Press action button to bite</mobile>
+			<y>66</y>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look> <!-- Only list what you want to change -->
+			<marks>store_demon_mischief</marks>
+			<mouth>pvampire_boy</mouth>
+			<facial>store_demon_mischief</facial>
+			<pants>store_demon_mischief</pants>
+			<shirt>store_demon_mischief</shirt>
+			<item>store_demon_mischief</item>
+			<pack>store_demon_mischief</pack>
+		</look>
+	</looks>
+
+</item>

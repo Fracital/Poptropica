@@ -1,0 +1,70 @@
+<part>
+	<id>goofball_zippyfred</id>
+	<type>item</type>
+	<costumizable>false</costumizable>
+	<specialAbility>
+		<className>game.data.specialAbility.character.PlayPopupAnim</className>
+		<useButton>true</useButton>
+		<triggerable>true</triggerable> 
+		<parameters>
+			<param id="zipPath">scenes/goofball/mainStreet/zippyfred_speed_lines.zip</param>
+			<param id="alignToPlayer">true</param>
+		</parameters>
+		<actions>
+			<actionChain id="before_actions">
+				<action class="AnimationAction" noWait="true">
+					<parameters>
+						<param id="char" type="entity">player</param>
+						<param id="animationClass" type="class">game.data.animation.entity.character.Drink</param>
+					</parameters>
+				</action>
+				<action class="AudioAction" startDelay=".2">
+					<parameters>
+						<param id="target" type="entity">player</param> 
+						<param id="soundUrl" type="string">effects/soft_bite_01.mp3</param> 
+					</parameters>
+				</action>
+				<action class="SetAlphaAction" startDelay=".8">
+					<parameters>
+						<param id="char" type="entity">player</param>
+						<param id="alpha" type="number">0</param>
+					</parameters>
+				</action>
+			</actionChain>
+			<actionChain id="now_actions">
+					<action class="AudioAction" startDelay="0">
+					<parameters>
+						<param id="target" type="entity">player</param> 
+						<param id="soundUrl" type="string">effects/whoosh_09.mp3</param> 
+					</parameters>
+				</action>
+				<action class="AudioAction" startDelay=".1">
+					<parameters>
+						<param id="target" type="entity">player</param> 
+						<param id="soundUrl" type="string">effects/whoosh_09.mp3</param> 
+					</parameters>
+				</action>
+				<action class="AudioAction" startDelay=".2">
+					<parameters>
+						<param id="target" type="entity">player</param> 
+						<param id="soundUrl" type="string">effects/whoosh_09.mp3</param> 
+					</parameters>
+				</action>
+				<action class="AudioAction" startDelay=".3">
+					<parameters>
+						<param id="target" type="entity">player</param> 
+						<param id="soundUrl" type="string">effects/whoosh_09.mp3</param> 
+					</parameters>
+				</action>
+			</actionChain>
+			<actionChain id="after_actions">
+				<action class="SetAlphaAction" noWait="true">
+					<parameters>
+						<param id="char" type="entity">player</param>
+						<param id="alpha" type="number">1</param>
+					</parameters>
+				</action>
+			</actionChain>
+		</actions>
+	</specialAbility>
+</part>

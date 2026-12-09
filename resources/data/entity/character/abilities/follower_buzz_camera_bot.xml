@@ -1,0 +1,9 @@
+<specialAbility id="follower_buzz_camera_bot">
+	<save>true</save>
+	<className>game.data.specialAbility.character.AddFollower</className>
+	<parameters>
+		<param id="id">3870</param>
+		<param id="zipPath">specialAbility/objects/followers/follower_buzz_camera_bot.zip</param>
+	</parameters>
+	<triggerable>false</triggerable>
+</specialAbility>

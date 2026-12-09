@@ -1,0 +1,29 @@
+<item id="5365">
+		<type>store</type>
+		<subType>general</subType>
+
+		<buttons>
+			<btn>
+					<label>APPLY LOOK</label>
+					<actions>
+					<action type="applyLook"/>
+				</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Succulent Seeds</value>
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+		
+	<looks>
+		<look>
+			<overpants>mem_succulent_seeds</overpants>
+		</look>
+	</looks> 
+	
+</item>

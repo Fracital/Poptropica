@@ -1,0 +1,40 @@
+<item id="3803"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Breezy Pride</value>
+		</text>
+		<text id="storeInstructions">
+			<web>Tap space bar to spin.</web>
+			<mobile>Tap ACTION to spin.</mobile>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look> <!-- Only list what you want to change -->
+			  <mouth>mythteen1</mouth>
+              <facial>store_pride2</facial>
+			<marks>store_pride2</marks>
+              <hair>store_pride2</hair>
+			<shirt>store_pride2</shirt>
+              <pants>store_pride2</pants>
+			<item>store_pride2_umbrella</item>
+		</look>
+	</looks>
+
+</item>

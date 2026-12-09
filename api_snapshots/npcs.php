@@ -1,0 +1,1 @@
+{"newPlayerButton":{"look":"1,16769649,4860951,00,00,squint,1,1,00,drHare,31,drHare,1,drHare,drHare,1,drHare"},"genderSelection":{"look":"1,16705078,0,00,00,3,1,1,00,shark,1,shark,fish,shark,shark,1,1"}}

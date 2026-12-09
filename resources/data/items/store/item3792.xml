@@ -1,0 +1,34 @@
+<item id="3792">
+		<type>store</type>
+		<subType>general</subType>
+	
+	<buttons>
+		<btn>
+			<index>0</index>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+
+	<textfields>
+		<text id="storeTitle">
+			<value>Garden Glamour</value>
+		</text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack"/>
+		<asset id="cardContent"/>
+	</assets>
+
+	<looks>
+		<look>
+			<mouth>sponsor_selenag</mouth>
+			<facial>store_summer_dress_outfit1</facial>
+			<hair>store_summer_dress_outfit1</hair>
+			<shirt>store_summer_dress_outfit1</shirt>
+		</look>
+	</looks> 
+</item>

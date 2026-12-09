@@ -1,0 +1,55 @@
+<item id="3737"> <!-- Change this card ID -->
+	<type>custom</type>
+	<subType>general</subType>
+	
+  	<buttons>
+  		<btn>
+				<index>0</index>
+			<conditional id="hasLook" isTrue="false"/>
+				<label>USE</label>
+				<actions>
+				<action type="applyLook" /> <!-- change tracking call -->
+			</actions>
+			</btn>
+			<btn>
+				<index>0</index>
+ 			<conditional id="hasLook" isTrue="true"/>
+				<label>PUT AWAY</label>
+				<actions>
+				<action type="removeLook"/>
+			</actions>
+			</btn>
+  	</buttons>
+	
+  	<textfields>
+	<!--	<text id="limited">
+			<value>FOR A LIMITED TIME ONLY</value>
+		</text>-->
+		<text id="subtitle">
+			<value>Fall Festival</value> <!-- Change this subtitle -->
+		</text>
+		<text id="adtitle">
+			<value>Plush Bear</value> <!-- Change this title -->
+		</text>
+			<text id="memberinstructions">
+				<web>Tap space bar to squeeze!</web>
+				<mobile>Tap ACTION to squeeze!</mobile>
+				<y>110</y>
+			</text>
+  	</textfields>
+	
+  	<assets>
+		<asset id="cardBack">
+    		<assetPath>items/limited/backs/AdBackgroundOrange.zip</assetPath> <!-- Change this background zip -->
+    	</asset>
+		<asset id="cardContent" />
+  	</assets>
+    <conditionals>
+			<conditional type="hasLook" />
+		</conditionals>
+  	<looks>
+	    <look>
+			<item>ev_bear</item>
+		</look>
+	</looks> 
+</item>

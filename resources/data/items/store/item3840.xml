@@ -1,0 +1,36 @@
+<item id="3840"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Heart Witch</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<skinColor>0x504558</skinColor>
+			<hairColor>0xe4bcf1</hairColor>
+			<mouth>witch</mouth>
+			<facial>store_heart_witch</facial>
+			<hair>store_heart_witch</hair>
+			<pants>store_heart_witch</pants>
+			<shirt>store_heart_witch</shirt>
+		</look>
+	</looks>
+
+</item>

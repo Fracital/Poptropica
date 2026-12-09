@@ -1,0 +1,31 @@
+<item id="5386">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY LOOK</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Elf</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<hair>mem_elf</hair>
+			<shirt>mem_elf</shirt>
+			<pants>mem_elf</pants>
+		</look>
+	</looks> 
+	
+</item>

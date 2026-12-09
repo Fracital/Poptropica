@@ -1,0 +1,35 @@
+<item id="3760"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Floral Spring</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look> <!-- Only list what you want to change -->
+			<mouth>skullnavigator</mouth>
+ 			<facial>store_floral_spring_dress</facial>
+  			<hair>store_floral_spring_dress</hair>
+  			<shirt>store_floral_spring_dress</shirt>
+  			<pants>hazmat1</pants>
+  			<item>store_white_purse</item>
+		</look>
+	</looks>
+
+</item>

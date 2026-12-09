@@ -1,0 +1,37 @@
+<item id="3845"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Pumpkin Punk</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<skinColor>0x925b46</skinColor>
+			<hairColor>0xfffbd7</hairColor>
+			<marks>store_pumpkin_punk</marks>
+			<mouth>sponsoredith</mouth>
+			<hair>store_pumpkin_punk</hair>
+			<pants>store_pumpkin_punk</pants>
+			<shirt>store_pumpkin_punk</shirt>
+			<item>store_pumpkin_punk</item>
+		</look>
+	</looks>
+
+</item>

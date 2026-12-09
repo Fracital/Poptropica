@@ -1,0 +1,52 @@
+<item id="15024">
+		<type>store</type>
+		<subType>general</subType>
+
+	<contentClass> <!-- This displays avatar  -->
+		<className>game.ui.card.CharacterContentView</className>
+		<parameters>
+			<param id="scale">0.7</param>
+			<param id="forceScale">true</param>
+		</parameters>
+		<y>-20</y>
+	</contentClass>
+
+	
+	<buttons>
+			<btn>
+			<index>0</index>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+		</buttons>
+
+	<textfields>
+		<text id="storeSubTitle">
+			<value>Arabian Nights 1</value>
+		</text>
+		<text id="storeTitle">
+			<value>Arabian Style</value>
+			</text>
+	</textfields>
+	
+	<assets>			
+		<asset id="cardBack" >
+			<assetPath>items/shared/CommonRoomStoreBackground.zip</assetPath>
+		</asset>
+	</assets>
+
+	<looks>
+		<look>
+			<mouth>ppromqueen1</mouth>
+			<facial>arabian_style</facial>
+			<hair>arabian_style</hair>
+			<shirt>arabian_style</shirt>
+			<pants>arabian_style</pants>
+			<overpants>arabian_style</overpants>
+			<eyeState>squint</eyeState>
+		</look>
+	</looks> 
+
+</item>

@@ -1,0 +1,19 @@
+<item id="bowlOfMilk">
+	<type>island</type>
+	<subType>carrot</subType>
+	<textfields>
+ 		<text>
+      		<value>Bowl of Milk</value>
+      		<size>35</size>
+    	</text>
+    	<text>
+      		<value>The bowl is now filled with milk.</value>
+      		<size>18</size>
+      		<y>101</y>
+    	</text>
+  	</textfields>
+	<assets>
+  		<asset id="cardBack" />
+    	<asset id="cardContent"/>
+    </assets>
+</item>

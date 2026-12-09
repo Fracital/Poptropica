@@ -1,0 +1,32 @@
+<item id="5388">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY LOOK</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Candy Cane Soldier</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<hair>mem_candycane</hair>
+			<item>mem_candycane</item>
+			<shirt>mem_candycane</shirt>
+			<pants>mem_candycane</pants>
+		</look>
+	</looks> 
+	
+</item>

@@ -1,0 +1,48 @@
+<item id="leaf_blower">
+	<type>island</type>
+	<subType>goofball</subType>
+	
+	<textfields>
+ 		<text>
+			<value>Leaf Blower</value>
+		</text>
+		<text id="instructions">
+			<value>Can clean a mess, or make one.</value>
+			<size>18</size>
+			<y>111</y>
+		</text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack"/>
+		<asset id="cardContent"/>
+	</assets>
+	
+	<buttons>
+		<btn>
+			<label>USE</label>
+			<actions>
+				<action type="triggerEvent">
+					<conditional id="inScene" isTrue="true"/>
+					<parameters>
+						<param id="event">use_leaf_blower</param>
+					</parameters>
+				</action>
+				<action type="triggerEvent">
+					<conditional id="inScene" isTrue="false"/>
+					<parameters>
+						<param id="event">cant_use_leaf_blower</param>
+					</parameters>
+				</action>
+			</actions>
+		</btn>
+	</buttons>
+	
+	<conditionals>
+		<conditional type="inScene">
+			<parameters>
+				<param id="validScenes">game.scenes.goofball.underground.Underground</param>
+			</parameters>
+		</conditional>
+	</conditionals>
+</item>

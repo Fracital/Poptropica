@@ -1,0 +1,38 @@
+<item id="3841"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Midnight Kitten</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<skinColor>0xffdfc8</skinColor>
+			<hairColor>0x262626</hairColor>
+			<marks>store_midnight_kitten</marks>
+			<mouth>midnight_kitten</mouth>
+			<facial>store_midnight_kitten</facial>
+			<hair>store_midnight_kitten</hair>
+			<overshirt>store_midnight_kitten</overshirt>
+			<pack>store_midnight_kitten</pack>
+
+		</look>
+	</looks>
+
+</item>

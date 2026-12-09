@@ -1,0 +1,35 @@
+<item id="3817"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Speedy Cycler</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look> <!-- Only list what you want to change -->
+			<mouth>15</mouth>
+			<facial>store_olympic_biker</facial>
+			<hair>store_olympic_biker</hair>
+			<pants>store_olympic_biker</pants>
+			<shirt>store_olympic_biker</shirt>
+			<overshirt>store_olympic_medal</overshirt>
+		</look>
+	</looks>
+
+</item>

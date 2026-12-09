@@ -1,0 +1,13 @@
+<item id="print_mayor">
+	<type>island</type>
+	<subType>goofball</subType>
+	<textfields>
+ 		<text>
+      		<value>Mayor's Print</value>
+    	</text>
+  	</textfields>
+	<assets>
+  		<asset id="cardBack"/>
+    	<asset id="cardContent"/>
+    </assets>
+</item>

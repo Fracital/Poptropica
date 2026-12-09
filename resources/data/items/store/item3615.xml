@@ -1,0 +1,36 @@
+<item id="3615">
+		<type>store</type>
+		<subType>general</subType>
+
+	
+		<buttons>
+	 		<btn>
+				<index>0</index>
+				<label>COSTUMIZE</label>
+				<actions>
+				<action type="costumize"/>
+			</actions>
+			</btn>
+ 	</buttons>
+		
+		<textfields>
+			<text id="storeTitle">
+				<value>Lilac Star Outfit</value>
+			</text>
+	</textfields>
+	
+		<assets>
+			<asset id="cardBack" />
+			<asset id="cardContent" />
+		</assets>
+		
+	<looks>
+		<look>
+			<mouth>mythbeach1</mouth>
+			<hair>spring_outfit_g1</hair>
+			<shirt>spring_outfit_g1</shirt>
+			<pants>spring_outfit_g1</pants>
+		</look>
+	</looks>
+	
+</item>

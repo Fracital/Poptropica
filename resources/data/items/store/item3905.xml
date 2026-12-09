@@ -1,0 +1,40 @@
+<item id="3905"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Zombie Redcoat</value>
+		</text>
+		<!--<text id="storeInstructions">
+			<web>Tap space bar to activate&#10;this outfit's special action!</web>
+			<mobile>Tap ACTION to activate&#10;this outfit's special action!</mobile>
+		</text>-->
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+			<shirt>fan_redcoat</shirt>
+			<pants>fan_redcoat</pants>
+			<marks>fan_redcoat</marks>
+			<mouth>fan_redcoat</mouth>
+			<overshirt>fan_redcoat</overshirt>
+			<hair>fan_redcoat</hair>
+
+		</look>
+	</looks>
+
+</item>

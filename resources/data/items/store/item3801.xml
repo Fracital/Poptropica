@@ -1,0 +1,34 @@
+<item id="3801">
+		<type>store</type>
+		<subType>general</subType>
+	
+	<buttons>
+		<btn>
+			<index>0</index>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+
+	<textfields>
+		<text id="storeTitle">
+			<value>Overall Shorts</value>
+		</text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack"/>
+	</assets>
+
+	<looks>
+		<look>
+			<mouth>lipsteethsmile1</mouth>
+			<facial>store_overall_shorts</facial>
+			<hair>store_overall_shorts</hair>
+			<shirt>store_overall_shorts</shirt>
+			<overshirt>store_overall_shorts</overshirt>
+		</look>
+	</looks> 
+</item>

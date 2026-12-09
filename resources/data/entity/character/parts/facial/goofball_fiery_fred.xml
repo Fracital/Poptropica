@@ -1,0 +1,41 @@
+<part>
+	<id>goofball_fiery_fred</id>
+	<type>facial</type>
+	<costumizable>false</costumizable>
+	<specialAbility>
+		<triggerable>false</triggerable>
+		<useButton>false</useButton>
+		<actions>
+			<actionChain id="before_actions">
+				<action class="SkinFrameAction" noWait="true" startDelay=".2">
+					<parameters>
+						<param id="char" type="entity">player</param>
+						<param id="partType" type="string">facial</param>
+						<param id="startFrame" type="string">on</param>
+						<param id="mode" type="string">gotoAndPlay</param>
+					</parameters>
+				</action>
+				<action class="AudioAction" startDelay=".2">
+					<parameters>
+						<param id="target" type="entity">player</param> 
+						<param id="soundUrl" type="string">effects/fire_burst_02.mp3</param> 
+					</parameters>
+				</action>
+				<action class="SetSkinAction" startDelay=".6">
+					<parameters>
+						<param type="entity">player</param>
+						<param type="string">facial</param>
+						<param type="string">blank</param>
+					</parameters>
+				</action>
+				<action class="SetSkinAction">
+					<parameters>
+						<param type="entity">player</param>
+						<param type="string">item</param>
+						<param type="string">goofball_fieryfred</param>
+					</parameters>
+				</action>
+			</actionChain>
+		</actions>
+	</specialAbility>
+</part>

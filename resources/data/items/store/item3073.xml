@@ -1,0 +1,35 @@
+<item id="3073">
+		<type>store</type>
+		<subType>general</subType>
+	
+		<buttons>
+			<btn>
+					<label>COSTUMIZE</label>
+					<actions>
+					<action type="costumize"/>
+				</actions>
+			</btn>
+		</buttons>
+		
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Frankenstein</value>
+	 	 	</text>
+		</textfields>
+		
+		<assets>
+			<asset id="cardBack" />
+			<asset id="cardContent" />
+		</assets>
+		
+		<looks>
+		 <look>
+			<marks>frankenstein</marks>
+			<mouth>flpirate3</mouth>
+			<hair>frankenstein</hair>
+			<pants>frankenstein</pants>
+			<shirt>frankenstein</shirt>
+			<overshirt>frankenstein</overshirt>
+		</look>
+	</looks> 
+</item>

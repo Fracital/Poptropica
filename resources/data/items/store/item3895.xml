@@ -1,0 +1,41 @@
+<item id="3895"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Cloaked Rogue</value>
+		</text>
+		<text id="memberinstructions"> <!-- Change any member instructions -->
+			<web>Tap space bar to shoot</web>
+			<mobile>Press action button to shoot</mobile>
+			<y>66</y>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look> <!-- Only list what you want to change -->
+			<mouth>14</mouth>
+			<facial>store_cloaked_rogue</facial>
+			<pants>store_cloaked_rogue</pants>
+			<shirt>store_cloaked_rogue</shirt>
+			<overpants>store_cloaked_rogue</overpants>
+			<item>store_cloaked_rogue</item>
+			<pack>store_cloaked_rogue</pack>
+		</look>
+	</looks>
+
+</item>

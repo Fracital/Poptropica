@@ -1,0 +1,35 @@
+<item id="3835"> <!-- Change this card ID -->
+  	<type>store</type>
+	<subType>general</subType>
+	
+  <buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+  	</buttons>
+  	<textfields>
+		<text id="storeTitle">
+			<value>Elf Queen</value>
+		</text>
+  	</textfields>
+	
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+	
+	<looks>
+		<look>
+		  <mouth>444</mouth>
+		  <marks>tt_elfqueen</marks>
+		  <hair>tt_elfqueen</hair>
+		  <shirt>tt_elfqueen</shirt>
+		  <pants>tt_elfqueen</pants>
+		  <pack>tt_elfqueen</pack>
+		</look>
+	</looks>
+
+</item>

@@ -1,0 +1,18 @@
+<item id="matchbook">
+	<type>island</type>
+	<subType>goofball</subType>
+	<textfields>
+ 		<text>
+      		<value>Crazy Club Matchbook</value>
+    	</text>
+		<text id="instructions">
+			<value>A clue left by Dr. Blandston.</value>
+			<size>18</size>
+			<y>111</y>
+		</text>
+  	</textfields>
+	<assets>
+  		<asset id="cardBack"/>
+    	<asset id="cardContent"/>
+    </assets>
+</item>

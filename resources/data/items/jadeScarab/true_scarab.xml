@@ -1,0 +1,20 @@
+<item id="true_scarab">
+	<type>island</type>
+	<subType>jadeScarab</subType>
+	
+	<textfields>
+ 		<text>
+			<value>The Genuine Article</value>
+		</text>
+		<text id="instructions">
+			<value>The true Jade Scarab.</value>
+			<size>18</size>
+			<y>90</y>
+		</text>
+	</textfields>
+	
+	<assets>
+		<asset id="cardBack"/>
+		<asset id="cardContent"/>
+	</assets>
+</item>

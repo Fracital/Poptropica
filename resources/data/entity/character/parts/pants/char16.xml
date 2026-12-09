@@ -1,0 +1,7 @@
+<part>
+	<id>char16</id>
+	<type>pants</type>
+	<colors>
+		<color id="pantsColor">0x0D6987</color>
+	</colors>
+</part>

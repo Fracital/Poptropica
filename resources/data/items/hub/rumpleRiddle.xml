@@ -1,0 +1,71 @@
+<item id="rumpleRiddle">
+	<type>island</type>
+	<subType>hub</subType>
+	
+	<contentClass>
+		<className>game.ui.card.MultiFrameContentView</className>
+		<parameters>
+			<param>items/hub/rumpleRiddle.zip</param>
+		</parameters>
+	</contentClass>
+	
+	<textfields>
+ 		<text id="title">
+			<conditional id="riddle1" isTrue="true"/>
+			<value>Rumpel's First Riddle</value>
+		</text>
+		<text id="title">
+			<conditional id="riddle2" isTrue="true"/>
+			<value>Rumpel's Second Riddle</value>
+		</text>
+		<text id="title">
+			<conditional id="riddle3" isTrue="true"/>
+			<value>Rumpel's 3rd Riddle</value>
+		</text>
+			<text id="instructions">
+			<value>Find the location in the riddle.</value>
+			<size>18</size>
+			<y>100</y>
+		</text>
+	</textfields>
+
+	<conditionals>
+		<conditional type="checkEvents" id="riddle1">
+			<parameters>
+				<param id="event">show_clue_1</param>
+				<param id="true">riddle1</param>
+			</parameters>
+		</conditional>
+		<conditional type="checkEvents" id="riddle2">
+			<parameters>
+				<param id="event">show_clue_2</param>
+				<param id="true">riddle2</param>
+			</parameters>
+		</conditional>
+		<conditional type="checkEvents" id="riddle3">
+			<parameters>
+				<param id="event">found_clue_3</param>
+				<param id="true">riddle3</param>
+			</parameters>
+		</conditional>
+	</conditionals>
+	<buttons>
+		<btn>
+			<label>EXAMINE</label>
+			<actions>
+				<action type="openPopup">
+					<parameters>
+						<param id="className">game.ui.popup.QuestEventPopup</param>
+						<param id="screenAsset">scenes/hub/sidequests/rumples_challenge/rumple_riddle.zip</param>
+						<param id="fill">false</param>
+						<param id="events">show_clue_1|hub,show_clue_2|hub,found_clue_3|hub</param>
+						<param id="values">riddle1,riddle2,riddle3</param>
+					</parameters>
+				</action>
+			</actions>
+		</btn>
+	</buttons>
+	<assets>
+		<asset id="cardBack"/>
+	</assets>
+</item>

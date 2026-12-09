@@ -1,0 +1,30 @@
+<item id="5410">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>COSTUMIZE</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Moon Elf Suit</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<overshirt>mem_moon_elf</overshirt>
+			<pants>mem_moon_elf</pants>
+		</look>
+	</looks> 
+	
+</item>

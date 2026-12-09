@@ -1,0 +1,32 @@
+<item id="5392">
+	<type>store</type>
+	<subType>general</subType>
+
+	<buttons>
+		<btn>
+			<label>APPLY LOOK</label>
+			<actions>
+				<action type="costumize"/>
+			</actions>
+		</btn>
+	</buttons>
+	<textfields>
+	 	 <text id="storeTitle">
+				<value>Snowflake Princess</value>
+	 	 </text>
+	</textfields>
+	<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+	</assets>
+		
+	<looks>
+		<look>
+			<hair>mem_snowflake</hair>
+			<pack>mem_snowflake</pack>
+			<pants>mem_snowflake</pants>
+			<shirt>mem_snowflake</shirt>
+		</look>
+	</looks> 
+	
+</item>

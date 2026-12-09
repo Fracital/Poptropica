@@ -1,0 +1,32 @@
+<item id="5361">
+		<type>store</type>
+		<subType>general</subType>
+
+		<buttons>
+			<btn>
+					<label>COSTUMIZE</label>
+					<actions>
+					<action type="costumize"/>
+				</actions>
+			</btn>
+		</buttons>
+		<textfields>
+	 	 	<text id="storeTitle">
+					<value>Master of all Dragons</value>
+	 	 	</text>
+		</textfields>
+		<assets>
+		<asset id="cardBack" />
+		<asset id="cardContent" />
+		</assets>
+		
+	<looks>
+		<look>
+			<facial>mem_master_of_all_dragons</facial>
+			<pants>sears5</pants>
+			<shirt>mem_master_of_all_dragons</shirt>
+			<overshirt>mem_master_of_all_dragons</overshirt>
+		</look>
+	</looks> 
+	
+</item>

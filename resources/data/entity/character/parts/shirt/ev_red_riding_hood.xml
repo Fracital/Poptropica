@@ -1,0 +1,11 @@
+<part>
+	<id>ev_red_riding_hood</id>
+	<type>shirt</type>
+	<hide>
+		<part>arm1</part>
+		<part>arm2</part>
+		<part>hand1</part>
+		<part>hand2</part>
+	</hide>
+	<costumizable>false</costumizable>
+</part>
